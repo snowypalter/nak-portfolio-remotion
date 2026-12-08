@@ -1,0 +1,3646 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#111718" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Nur Abdullah Kholiq — Pharmacy &amp; Digital Creative Portfolio</title>
+  <meta name="description" content="Portofolio profesional Nur Abdullah Kholiq — Mahasiswa S1 Farmasi Klinis, Kreator Konten Digital, dan Pengembang Aplikasi Web Edukasi Kesehatan." />
+  <meta property="og:title" content="Nur Abdullah Kholiq — Pharmacy &amp; Digital Creative" />
+  <meta property="og:description" content="Portfolio menggabungkan ketelitian farmasi klinis, narasi visual, dan pengembangan web edukasi kesehatan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/src/assets/images/hero_director_portrait_1796740114255.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nur Abdullah Kholiq — Pharmacy &amp; Digital Creative" />
+  <meta name="twitter:description" content="Clinical Pharmacy, Digital Content Creation &amp; Interactive Health Web Apps." />
+  <meta name="twitter:image" content="/src/assets/images/hero_director_portrait_1796740114255.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111718'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%238EA184' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23EFF3F2' font-family='system-ui,sans-serif' font-size='26' font-weight='800'%3ENK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/src/assets/images/hero_director_portrait_1796740114255.jpg" />
+  <style>
+    :root {
+      /* Karelia Boreal Slate, Deep Spruce, Slate Mist & Moss Sage Palette */
+      --bg-base: #111718;
+      --bg-surface: #182022;
+      --bg-card: #20292B;
+      --bg-elevated: #283335;
+      --bg-mist: #4A5659;
+
+      --ink-primary: #EFF3F2;
+      --ink-secondary: #B4C0C2;
+      --ink-muted: #7C8A8C;
+
+      --accent-sage: #8EA184;
+      --accent-sage-hover: #A2B598;
+      --accent-mist: #B2C3C4;
+      --accent-olive: #4D543D;
+      --accent-pine: #24302C;
+      --accent-on-sage: #0E1514;
+
+      --line-subtle: rgba(239, 243, 242, 0.09);
+      --line-medium: rgba(239, 243, 242, 0.17);
+      --line-accent: rgba(142, 161, 132, 0.46);
+
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+      --r-sm: 10px;
+      --r-md: 16px;
+      --r-lg: 22px;
+      --r-pill: 999px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      width: 100%;
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background: var(--bg-base);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle Nordic atmospheric vignette */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 900;
+      background: radial-gradient(circle at 50% 42%, transparent 58%, rgba(7, 11, 12, 0.46) 100%);
+    }
+
+    ::selection {
+      background: var(--accent-sage);
+      color: var(--accent-on-sage);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+    img { display: block; max-width: 100%; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-sage);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: min(1240px, 92vw);
+      margin-inline: auto;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* =========================================================================
+       SCROLL PROGRESS + STICKY NAVIGATION
+       ========================================================================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(17, 23, 24, 0.82);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line-subtle);
+      transition: background 260ms var(--ease), box-shadow 260ms var(--ease), border-color 260ms var(--ease);
+    }
+
+    .topbar.scrolled {
+      background: rgba(13, 19, 20, 0.94);
+      border-bottom-color: var(--line-medium);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.36);
+    }
+
+    .scroll-progress {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-olive), var(--accent-sage), var(--accent-mist));
+      transform-origin: left center;
+      transform: scaleX(0);
+      pointer-events: none;
+    }
+
+    .topbar-inner {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-weight: 700;
+      font-size: 0.96rem;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1.5px solid var(--accent-sage);
+      background: var(--bg-card);
+      flex-shrink: 0;
+    }
+
+    .brand-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 180ms var(--ease);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--ink-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: var(--r-pill);
+      background: var(--bg-card);
+      border: 1px solid var(--line-subtle);
+    }
+
+    .lang-toggle button {
+      min-height: 28px;
+      padding: 0 0.65rem;
+      border-radius: var(--r-pill);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: background 160ms var(--ease), color 160ms var(--ease);
+    }
+
+    .lang-toggle button.active {
+      background: var(--accent-sage);
+      color: var(--accent-on-sage);
+    }
+
+    /* Folioblox Action Button with Circle Arrow Badge */
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      min-height: 40px;
+      padding: 0.35rem 0.4rem 0.35rem 1.05rem;
+      border-radius: var(--r-pill);
+      background: var(--ink-primary);
+      color: var(--accent-on-sage);
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: transform 180ms var(--ease), background 180ms var(--ease);
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-1px);
+      background: #ffffff;
+    }
+
+    .btn-pill-arrow {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent-olive);
+      color: var(--ink-primary);
+      display: grid;
+      place-items: center;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .btn-pill.sage {
+      background: var(--accent-sage);
+      color: var(--accent-on-sage);
+    }
+
+    .btn-pill.sage:hover {
+      background: var(--accent-sage-hover);
+    }
+
+    .btn-pill.sage .btn-pill-arrow {
+      background: var(--bg-base);
+      color: var(--ink-primary);
+    }
+
+    .btn-pill.ghost {
+      background: var(--bg-card);
+      color: var(--ink-primary);
+      border: 1px solid var(--line-medium);
+    }
+
+    .btn-pill.ghost:hover {
+      border-color: var(--accent-sage);
+    }
+
+    .btn-pill.ghost .btn-pill-arrow {
+      background: var(--bg-elevated);
+      color: var(--accent-sage);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--line-medium);
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-primary);
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--line-subtle);
+      background: var(--bg-surface);
+      padding: 0.75rem 4vw 1.25rem;
+    }
+
+    .mobile-drawer.open {
+      display: grid;
+      gap: 0.2rem;
+    }
+
+    .mobile-drawer a {
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--line-subtle);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .mobile-drawer-utils {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 0.9rem;
+      gap: 1rem;
+    }
+
+    /* =========================================================================
+       UNIFORM VECTOR ICON SYSTEM (Clean monochrome + Nordic sage harmony)
+       ========================================================================= */
+    .icon-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      border: 1px solid var(--line-medium);
+      background: rgba(142, 161, 132, 0.08);
+      display: grid;
+      place-items: center;
+      color: var(--accent-sage);
+      flex-shrink: 0;
+    }
+
+    .icon-badge svg {
+      width: 19px;
+      height: 19px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Decorative Karelia Hairline Mandala Ornament (scroll-reactive) */
+    .botanical-ornament {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.14;
+      color: var(--ink-primary);
+      will-change: transform;
+    }
+
+    .botanical-ornament svg {
+      width: 100%;
+      height: 100%;
+      stroke: currentColor;
+      fill: none;
+    }
+
+    /* =========================================================================
+       DOMAIN MOTION ENGINE (Pharmacy Capsules, Elixir Flask, Vibe Code & Waves)
+       ========================================================================= */
+    @keyframes capsuleBob {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(-14deg); }
+      50% { transform: translate3d(0, -4px, 0) rotate(-6deg); }
+    }
+    @keyframes bubbleRise {
+      0% { transform: translate3d(0, 4px, 0) scale(0.7); opacity: 0.25; }
+      55% { opacity: 0.95; }
+      100% { transform: translate3d(0, -8px, 0) scale(1.1); opacity: 0; }
+    }
+    @keyframes potionSway {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(5deg); }
+    }
+    @keyframes caretBlink {
+      0%, 48% { opacity: 1; }
+      52%, 100% { opacity: 0.15; }
+    }
+    @keyframes codeSlide {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(2px, -2px, 0); }
+    }
+    @keyframes eqBar {
+      0%, 100% { transform: scaleY(0.42); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes ecgSweep {
+      0% { stroke-dashoffset: 38; opacity: 0.55; }
+      50% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: -38; opacity: 0.55; }
+    }
+    @keyframes wavePulse {
+      0%, 100% { opacity: 0.3; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+    @keyframes marqueeScroll {
+      from { transform: translate3d(0, 0, 0); }
+      to { transform: translate3d(-50%, 0, 0); }
+    }
+
+    .anim-capsule { transform-origin: center; animation: capsuleBob 3.4s ease-in-out infinite; }
+    .anim-potion { transform-origin: 50% 70%; animation: potionSway 4s ease-in-out infinite; }
+    .anim-bubble-1 { animation: bubbleRise 2.2s ease-in infinite; }
+    .anim-bubble-2 { animation: bubbleRise 2.6s ease-in infinite 0.9s; }
+    .anim-caret { animation: caretBlink 1.15s steps(1) infinite; }
+    .anim-code { animation: codeSlide 3s ease-in-out infinite; }
+    .anim-eq-1 { transform-origin: center bottom; animation: eqBar 1.1s ease-in-out infinite; }
+    .anim-eq-2 { transform-origin: center bottom; animation: eqBar 1.1s ease-in-out infinite 0.25s; }
+    .anim-eq-3 { transform-origin: center bottom; animation: eqBar 1.1s ease-in-out infinite 0.5s; }
+    .anim-ecg { stroke-dasharray: 38; animation: ecgSweep 2.4s linear infinite; }
+    .anim-wave-1 { transform-origin: center; animation: wavePulse 2.1s ease-in-out infinite; }
+    .anim-wave-2 { transform-origin: center; animation: wavePulse 2.1s ease-in-out infinite 0.45s; }
+
+    /* =========================================================================
+       SECTION 01: FOLIOBLOX HERO SHOWCASE CARD + KARELIA BAND + AFFILIATION BAR
+       ========================================================================= */
+    .hero-section {
+      padding: 1.15rem 0 1.85rem;
+    }
+
+    .hero-card {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      min-height: 448px;
+      border: 1px solid var(--line-medium);
+      background: linear-gradient(125deg, #111718 0%, #1d2929 50%, #3a4948 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2.15rem 2.5rem 1.75rem;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.62);
+    }
+
+    /* Blended Hero Character Illustration with Scroll Parallax */
+    .hero-artwork {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero-artwork img {
+      width: 100%;
+      height: 108%;
+      object-fit: cover;
+      object-position: 78% 28%;
+      opacity: 0.88;
+      filter: saturate(0.82) contrast(1.05) brightness(0.92);
+      transform: translate3d(0, var(--hero-parallax, 0px), 0) scale(1.04);
+      will-change: transform;
+    }
+
+    .hero-artwork::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(95deg, rgba(13, 19, 20, 0.94) 0%, rgba(21, 30, 31, 0.74) 48%, rgba(74, 86, 89, 0.24) 100%),
+        linear-gradient(to top, rgba(13, 19, 20, 0.94) 0%, transparent 48%);
+    }
+
+    .hero-top-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 2rem;
+      align-items: end;
+      margin-top: 0.65rem;
+    }
+
+    .hero-kicker {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent-sage);
+      margin-bottom: 0.55rem;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-title {
+      font-size: clamp(2.85rem, 5.6vw, 4.6rem);
+      font-weight: 800;
+      line-height: 0.96;
+      letter-spacing: -0.035em;
+      color: var(--ink-primary);
+    }
+
+    .hero-side-note {
+      max-width: 34ch;
+      justify-self: end;
+      text-align: left;
+      padding: 1.15rem 1.35rem;
+      border-radius: var(--r-md);
+      background: rgba(17, 23, 24, 0.72);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(239, 243, 242, 0.14);
+    }
+
+    .hero-side-note strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-side-note p {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    /* Animated Live-Motion Discipline Trio inside Hero (eliminates middle void) */
+    .hero-motion-strip {
+      position: relative;
+      z-index: 2;
+      margin-top: 1.75rem;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+
+    .motion-chip {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.75rem 0.95rem;
+      border-radius: var(--r-sm);
+      background: rgba(17, 23, 24, 0.74);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(239, 243, 242, 0.12);
+      transition: border-color 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .motion-chip:hover {
+      border-color: var(--accent-sage);
+      transform: translateY(-2px);
+    }
+
+    .motion-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: rgba(142, 161, 132, 0.11);
+      border: 1px solid rgba(142, 161, 132, 0.24);
+      display: grid;
+      place-items: center;
+      color: var(--accent-sage);
+      flex-shrink: 0;
+    }
+
+    .motion-icon-box svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .motion-chip-copy strong {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.25;
+    }
+
+    .motion-chip-copy span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-secondary);
+      margin-top: 0.15rem;
+    }
+
+    /* Bottom 4-column Pillar Rail inside Hero Card */
+    .hero-rail {
+      position: relative;
+      z-index: 2;
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(239, 243, 242, 0.18);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .hero-rail-btn {
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      padding: 0.55rem 0.65rem;
+      border-radius: var(--r-sm);
+      transition: background 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .hero-rail-btn:hover {
+      background: rgba(142, 161, 132, 0.14);
+      transform: translateY(-2px);
+    }
+
+    .hero-rail-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-sage);
+    }
+
+    .hero-rail-label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .hero-rail-sub {
+      font-size: 0.78rem;
+      color: rgba(239, 243, 242, 0.74);
+    }
+
+    /* Karelia 4-Segment Atmospheric Color Band */
+    .karelia-band {
+      margin-top: 1.1rem;
+      border-radius: var(--r-sm);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border: 1px solid var(--line-subtle);
+    }
+
+    .karelia-band-cell {
+      padding: 0.55rem 0.75rem;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(239, 243, 242, 0.88);
+    }
+
+    .karelia-band-cell:nth-child(1) { background: var(--accent-olive); }
+    .karelia-band-cell:nth-child(2) { background: var(--accent-pine); }
+    .karelia-band-cell:nth-child(3) { background: var(--bg-mist); color: #ffffff; }
+    .karelia-band-cell:nth-child(4) { background: var(--bg-card); }
+
+    /* Affiliation / Trust Strip directly below Hero Card */
+    .trust-strip {
+      margin-top: 1.35rem;
+      padding: 1.15rem 1.5rem;
+      border-radius: var(--r-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--line-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .trust-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      max-width: 18ch;
+      line-height: 1.35;
+    }
+
+    .trust-logos {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .trust-item svg {
+      width: 17px;
+      height: 17px;
+      stroke: var(--accent-sage);
+      fill: none;
+      stroke-width: 1.85;
+    }
+
+    /* Kinetic Editorial Marquee Ribbon */
+    .discipline-marquee {
+      margin-top: 1rem;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--line-subtle);
+      background: var(--bg-surface);
+      overflow: hidden;
+      padding: 0.65rem 0;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      align-items: center;
+      gap: 2.25rem;
+      animation: marqueeScroll 32s linear infinite;
+    }
+
+    .discipline-marquee:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .marquee-item svg {
+      width: 15px;
+      height: 15px;
+      stroke: var(--accent-sage);
+      fill: none;
+      stroke-width: 1.8;
+    }
+
+    /* =========================================================================
+       SHARED SECTION HEADERS
+       ========================================================================= */
+    .section {
+      padding: 2.85rem 0;
+      border-top: 1px solid var(--line-subtle);
+      position: relative;
+    }
+
+    .kicker {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-sage);
+      margin-bottom: 0.45rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section-head-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+      gap: 2rem;
+      align-items: end;
+      margin-bottom: 1.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      color: var(--ink-primary);
+    }
+
+    .section-lead {
+      font-size: 0.96rem;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    /* =========================================================================
+       SECTION 02: ABOUT SPLIT (Text Left + 2x2 Animated Pillars + Portrait Right)
+       ========================================================================= */
+    .about-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 2.5rem;
+      align-items: stretch;
+    }
+
+    .about-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .about-headline {
+      font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
+      color: var(--ink-primary);
+      margin-bottom: 1rem;
+    }
+
+    .about-headline span {
+      display: block;
+      color: var(--accent-sage);
+    }
+
+    .about-sub {
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin-bottom: 0.75rem;
+      line-height: 1.45;
+    }
+
+    .about-body {
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      line-height: 1.7;
+      margin-bottom: 1.25rem;
+    }
+
+    .about-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .about-pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.35rem;
+    }
+
+    .about-pillar-box {
+      padding: 0.85rem 0.95rem;
+      border-radius: var(--r-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--line-subtle);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      transition: border-color 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .about-pillar-box:hover {
+      border-color: var(--line-accent);
+      transform: translateY(-2px);
+    }
+
+    .about-pillar-box strong {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.25;
+    }
+
+    .about-pillar-box p {
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+      margin-top: 0.2rem;
+    }
+
+    .about-portrait-card {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      min-height: 440px;
+      height: 100%;
+      background: linear-gradient(155deg, #2d3b3d, #131a1b);
+      border: 1px solid var(--line-medium);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+    }
+
+    .about-portrait-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+      filter: saturate(0.84) contrast(1.04);
+      transform: translate3d(0, var(--portrait-parallax, 0px), 0) scale(1.09);
+      transition: transform 500ms var(--ease);
+      will-change: transform;
+    }
+
+    .about-portrait-card:hover img {
+      transform: translate3d(0, var(--portrait-parallax, 0px), 0) scale(1.12);
+    }
+
+    .portrait-caption-bar {
+      position: absolute;
+      left: 1rem;
+      right: 1rem;
+      bottom: 1rem;
+      padding: 0.9rem 1.1rem;
+      border-radius: var(--r-sm);
+      background: rgba(17, 23, 24, 0.86);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(239, 243, 242, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .portrait-caption-bar strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--ink-primary);
+    }
+
+    .portrait-caption-bar span {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--accent-sage);
+    }
+
+    /* =========================================================================
+       SECTION 03: INTERACTIVE 3-CARD ILLUSTRATED FLASHCARDS ("BEHIND THE WORKS")
+       ========================================================================= */
+    .flashcard-trio {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    .flashcard {
+      position: relative;
+      min-height: 410px;
+      perspective: 1200px;
+    }
+
+    .flashcard-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 410px;
+      transform-style: preserve-3d;
+      transition: transform 550ms var(--ease);
+    }
+
+    .flashcard.flipped .flashcard-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flashcard-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: var(--r-md);
+      overflow: hidden;
+      border: 1px solid var(--line-medium);
+      background: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .flashcard-front img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.84) contrast(1.04);
+      transition: transform 420ms var(--ease);
+    }
+
+    .flashcard:hover .flashcard-front img {
+      transform: scale(1.04);
+    }
+
+    .flashcard-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(13, 19, 20, 0.96) 0%, rgba(17, 23, 24, 0.5) 50%, rgba(17, 23, 24, 0.12) 100%);
+    }
+
+    .flashcard-front-body {
+      position: relative;
+      z-index: 2;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .flashcard-tag {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-sage);
+    }
+
+    .flashcard-front-body h3 {
+      font-size: 1.32rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    .flashcard-front-body p {
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .flip-trigger {
+      margin-top: 0.5rem;
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.42rem 0.85rem;
+      border-radius: var(--r-pill);
+      background: rgba(239, 243, 242, 0.12);
+      border: 1px solid rgba(239, 243, 242, 0.24);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #ffffff;
+      transition: background 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
+    }
+
+    .flip-trigger:hover {
+      background: var(--accent-sage);
+      border-color: var(--accent-sage);
+      color: var(--accent-on-sage);
+    }
+
+    .flashcard-back {
+      transform: rotateY(180deg);
+      justify-content: space-between;
+      padding: 1.5rem;
+      background: linear-gradient(160deg, #1f292b 0%, #131a1b 100%);
+    }
+
+    .flashcard-back-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+
+    .flashcard-back-head h4 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .flashcard-points {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      margin: 1rem 0;
+    }
+
+    .flashcard-points li {
+      display: grid;
+      grid-template-columns: 16px 1fr;
+      gap: 0.5rem;
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.48;
+    }
+
+    .flashcard-points li::before {
+      content: "✓";
+      color: var(--accent-sage);
+      font-weight: 800;
+    }
+
+    .flashcard-back-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    /* =========================================================================
+       SECTION 04: 3-TIER CAPABILITIES CARDS (Karelia Slate Mist Highlight Card)
+       ========================================================================= */
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+      align-items: stretch;
+    }
+
+    .tier-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--r-md);
+      border: 1px solid var(--line-subtle);
+      background: var(--bg-surface);
+      padding: 1.85rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .tier-card.featured {
+      background: linear-gradient(155deg, #3a4649 0%, #4A5659 100%);
+      border-color: rgba(239, 243, 242, 0.28);
+      color: var(--ink-primary);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+    }
+
+    .tier-head-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .tier-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-sage);
+    }
+
+    .tier-card.featured .tier-label {
+      color: #d8e4d3;
+    }
+
+    .tier-card h3 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 0.25rem 0 0.65rem;
+      color: #ffffff;
+    }
+
+    .tier-desc {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .tier-card.featured .tier-desc {
+      color: rgba(239, 243, 242, 0.92);
+    }
+
+    .tier-list {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    .tier-card.featured .tier-list {
+      border-top-color: rgba(239, 243, 242, 0.24);
+    }
+
+    .tier-list li {
+      display: grid;
+      grid-template-columns: 16px 1fr;
+      gap: 0.55rem;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+    }
+
+    .tier-card.featured .tier-list li {
+      color: #eff4f2;
+    }
+
+    .tier-list li::before {
+      content: "•";
+      color: var(--accent-sage);
+      font-weight: 800;
+    }
+
+    .tier-card.featured .tier-list li::before {
+      color: #ffffff;
+    }
+
+    /* =========================================================================
+       SECTION 05: 2x2 PROJECT SHOWCASE FLASHCARDS + ARCHIVE PROOF FILTER
+       ========================================================================= */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-tab {
+      min-height: 38px;
+      padding: 0.4rem 1rem;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-subtle);
+      background: var(--bg-surface);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      transition: background 160ms var(--ease), color 160ms var(--ease), border-color 160ms var(--ease);
+    }
+
+    .filter-tab:hover {
+      border-color: var(--line-medium);
+      color: var(--ink-primary);
+    }
+
+    .filter-tab.active {
+      background: var(--accent-sage);
+      border-color: var(--accent-sage);
+      color: var(--accent-on-sage);
+    }
+
+    .filter-count {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .projects-grid.cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .project-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--line-subtle);
+      border-radius: var(--r-md);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      text-align: left;
+      transition: transform 260ms var(--ease), border-color 220ms var(--ease), box-shadow 260ms var(--ease);
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-sage);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .project-thumb {
+      aspect-ratio: 16 / 10;
+      border-radius: var(--r-sm);
+      overflow: hidden;
+      background: var(--bg-base);
+      border: 1px solid var(--line-subtle);
+      position: relative;
+    }
+
+    .project-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      filter: saturate(0.84) contrast(1.04);
+      transition: transform 420ms var(--ease);
+    }
+
+    /* Cohesive slate-pine toning on archive real-world screenshots */
+    .project-thumb.toned img {
+      object-position: top center;
+      filter: contrast(1.04) saturate(0.82) brightness(0.94);
+    }
+
+    .project-thumb.contain img {
+      object-fit: contain;
+      padding: 0.75rem;
+      filter: saturate(0.82) brightness(0.95);
+    }
+
+    .project-card:hover .project-thumb img {
+      transform: scale(1.03);
+    }
+
+    .thumb-motion-badge {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      z-index: 2;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(17, 23, 24, 0.82);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(239, 243, 242, 0.18);
+      display: grid;
+      place-items: center;
+      color: var(--accent-sage);
+      pointer-events: none;
+    }
+
+    .thumb-motion-badge svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .project-body {
+      padding: 0.15rem 0.35rem 0.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+    }
+
+    .project-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-sage);
+    }
+
+    .project-body h3 {
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .project-body p {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .project-foot {
+      margin-top: auto;
+      padding-top: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .project-metric {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    /* =========================================================================
+       SECTION 06: TIMELINE FLASHCARD ROWS (Folioblox Recent Work Accordion)
+       ========================================================================= */
+    .timeline-rows {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .timeline-row {
+      border-radius: var(--r-md);
+      border: 1px solid var(--line-subtle);
+      background: var(--bg-surface);
+      overflow: hidden;
+      transition: border-color 180ms var(--ease);
+    }
+
+    .timeline-row.open {
+      border-color: var(--line-accent);
+      background: var(--bg-card);
+    }
+
+    .timeline-trigger {
+      width: 100%;
+      padding: 1.2rem 1.45rem;
+      display: grid;
+      grid-template-columns: 40px 1fr auto;
+      align-items: center;
+      gap: 1.1rem;
+      text-align: left;
+    }
+
+    .timeline-head-copy span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-sage);
+      margin-bottom: 0.15rem;
+    }
+
+    .timeline-head-copy strong {
+      display: block;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .timeline-head-copy p {
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      margin-top: 0.15rem;
+    }
+
+    .timeline-year {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+    }
+
+    .timeline-year-badge {
+      padding: 0.28rem 0.65rem;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-medium);
+      background: var(--bg-base);
+    }
+
+    .timeline-drawer {
+      display: none;
+      padding: 0 1.45rem 1.45rem 4.65rem;
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    .timeline-row.open .timeline-drawer {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+      gap: 1.5rem;
+      padding-top: 1.2rem;
+      align-items: center;
+    }
+
+    .timeline-bullets {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .timeline-bullets li {
+      display: grid;
+      grid-template-columns: 16px 1fr;
+      gap: 0.5rem;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .timeline-bullets li::before {
+      content: "→";
+      color: var(--accent-sage);
+      font-family: var(--font-mono);
+    }
+
+    .timeline-drawer-media {
+      aspect-ratio: 16 / 10;
+      border-radius: var(--r-sm);
+      overflow: hidden;
+      border: 1px solid var(--line-subtle);
+    }
+
+    .timeline-drawer-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.84) contrast(1.04);
+    }
+
+    /* =========================================================================
+       SECTION 07: CONTACT, CREDITS & PRINTABLE CV HUB
+       ========================================================================= */
+    .connect-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 1.5rem;
+    }
+
+    .panel-card {
+      border-radius: var(--r-md);
+      border: 1px solid var(--line-subtle);
+      background: var(--bg-surface);
+      padding: 1.85rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 40px 82px 1fr auto;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+
+    .contact-row:last-child {
+      border-bottom: 0;
+    }
+
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .contact-val {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      overflow-wrap: anywhere;
+    }
+
+    .contact-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .copy-chip {
+      min-height: 28px;
+      padding: 0 0.65rem;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-subtle);
+      background: var(--bg-card);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-secondary);
+      transition: border-color 160ms var(--ease), color 160ms var(--ease);
+    }
+
+    .copy-chip:hover {
+      border-color: var(--accent-sage);
+      color: var(--accent-sage);
+    }
+
+    .credentials-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .cred-box {
+      padding: 1rem;
+      border-radius: var(--r-sm);
+      background: var(--bg-card);
+      border: 1px solid var(--line-subtle);
+    }
+
+    .cred-box span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--accent-sage);
+      text-transform: uppercase;
+      margin-bottom: 0.25rem;
+    }
+
+    .cred-box strong {
+      display: block;
+      font-size: 0.9rem;
+      color: #ffffff;
+    }
+
+    .cred-box p {
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      margin-top: 0.2rem;
+    }
+
+    .panel-availability {
+      padding-top: 0.95rem;
+      border-top: 1px solid var(--line-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .panel-availability-copy strong {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--ink-primary);
+    }
+
+    .panel-availability-copy span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-secondary);
+      margin-top: 0.15rem;
+    }
+
+    .footer {
+      border-top: 1px solid var(--line-subtle);
+      padding: 1.5rem 0 2rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    /* =========================================================================
+       LIGHTBOX MODAL (Dual View: Cohesive Artwork / Live Proof Preview)
+       ========================================================================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(9, 13, 14, 0.92);
+      backdrop-filter: blur(12px);
+      display: grid;
+      place-items: center;
+      padding: 1.25rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease);
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-dialog {
+      width: min(940px, 94vw);
+      max-height: 90svh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--line-medium);
+      border-radius: var(--r-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      position: relative;
+    }
+
+    .lightbox-media {
+      background: var(--bg-base);
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      gap: 0.85rem;
+    }
+
+    .lightbox-media img {
+      max-height: 58svh;
+      width: auto;
+      border-radius: var(--r-sm);
+      object-fit: contain;
+    }
+
+    .lightbox-proof-switch {
+      display: none;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .lightbox-proof-switch.show {
+      display: flex;
+    }
+
+    .proof-toggle-btn {
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-medium);
+      background: var(--bg-card);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-secondary);
+    }
+
+    .proof-toggle-btn.active {
+      background: var(--accent-sage);
+      border-color: var(--accent-sage);
+      color: var(--accent-on-sage);
+    }
+
+    .lightbox-body {
+      padding: 2.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--line-medium);
+      background: var(--bg-card);
+      color: #ffffff;
+      font-size: 1.25rem;
+      display: grid;
+      place-items: center;
+      z-index: 5;
+    }
+
+    .lightbox-close:hover {
+      border-color: var(--accent-sage);
+      color: var(--accent-sage);
+    }
+
+    .lightbox-body h3 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #ffffff;
+      margin: 0.45rem 0 0.85rem;
+    }
+
+    .lightbox-body p {
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      line-height: 1.68;
+    }
+
+    .lightbox-role {
+      margin-top: 0.9rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--line-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent-mist);
+      line-height: 1.5;
+    }
+
+    .lightbox-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .lightbox-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .lb-nav-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--line-medium);
+      background: var(--bg-card);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+    }
+
+    .lb-nav-btn:hover {
+      border-color: var(--accent-sage);
+      color: var(--accent-sage);
+    }
+
+    .lb-counter {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      padding: 0 0.35rem;
+    }
+
+    .toast {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 2500;
+      padding: 0.72rem 1.1rem;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--line-accent);
+      background: var(--bg-elevated);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================================
+       SCROLL ANIMATION CHOREOGRAPHY (Directional Reveals, Stagger & Parallax)
+       ========================================================================= */
+    [data-reveal] {
+      opacity: 0;
+      transform: translate3d(0, 28px, 0) scale(0.985);
+      filter: blur(4px);
+      transition:
+        opacity 680ms var(--ease) var(--reveal-delay, 0ms),
+        transform 680ms var(--ease) var(--reveal-delay, 0ms),
+        filter 680ms var(--ease) var(--reveal-delay, 0ms);
+      will-change: opacity, transform;
+    }
+
+    [data-reveal="left"] {
+      transform: translate3d(-34px, 0, 0);
+    }
+
+    [data-reveal="right"] {
+      transform: translate3d(34px, 0, 0);
+    }
+
+    [data-reveal="zoom"] {
+      transform: translate3d(0, 18px, 0) scale(0.93);
+    }
+
+    [data-reveal].revealed {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+      filter: blur(0);
+    }
+
+    /* Staggered child cascade inside grid/list containers */
+    [data-stagger] [data-stagger-item] {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0) scale(0.98);
+      transition:
+        opacity 560ms var(--ease) calc(var(--stagger-i, 0) * 85ms),
+        transform 560ms var(--ease) calc(var(--stagger-i, 0) * 85ms);
+    }
+
+    [data-reveal].revealed [data-stagger] [data-stagger-item],
+    [data-stagger].revealed [data-stagger-item],
+    [data-stagger-item].revealed {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    @keyframes cardFilterIn {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 16px, 0) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
+    .project-card.filter-pop {
+      animation: cardFilterIn 460ms var(--ease) both;
+      animation-delay: calc(var(--stagger-i, 0) * 65ms);
+    }
+
+    /* =========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================= */
+    @media (max-width: 1050px) {
+      .hero-top-content,
+      .hero-motion-strip,
+      .section-head-split,
+      .about-split,
+      .flashcard-trio,
+      .tiers-grid,
+      .projects-grid.cols-3,
+      .connect-grid,
+      .lightbox-dialog,
+      .timeline-row.open .timeline-drawer {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-side-note {
+        justify-self: start;
+      }
+
+      .hero-rail {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .about-portrait-card {
+        min-height: 360px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .nav-actions {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .hero-card {
+        padding: 1.75rem 1.35rem 1.5rem;
+        min-height: 440px;
+      }
+
+      .about-pillars-grid,
+      .projects-grid,
+      .credentials-mini-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-drawer {
+        padding-left: 1.45rem;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero-rail,
+      .karelia-band {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .contact-row {
+        grid-template-columns: 40px 1fr;
+      }
+
+      .contact-label {
+        display: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      [data-reveal], [data-stagger] [data-stagger-item] {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+      }
+      .hero-artwork img,
+      .about-portrait-card img,
+      .botanical-ornament,
+      .marquee-track {
+        transform: none !important;
+        animation: none !important;
+      }
+      .flashcard.flipped .flashcard-inner { transform: none; }
+      .flashcard.flipped .flashcard-front { display: none; }
+      .flashcard.flipped .flashcard-back { transform: none; position: relative; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      body { background: #ffffff !important; color: #111111 !important; }
+      body::after, .topbar, .toast, .lightbox, .btn-pill, .copy-chip, .filter-bar, .flip-trigger { display: none !important; }
+      .hero-card, .panel-card, .tier-card, .project-card, .timeline-row {
+        background: #ffffff !important;
+        color: #111111 !important;
+        border: 1px solid #cccccc !important;
+        box-shadow: none !important;
+      }
+      .hero-title, h2, h3, h4, strong, .contact-val { color: #111111 !important; }
+      p, li, span { color: #333333 !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-avatar">
+          <img src="/assets/aistudio/image_dae9a275.png" alt="Avatar Nur Abdullah Kholiq" referrerPolicy="no-referrer" />
+        </span>
+        <span>Nur Abdullah</span>
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links" id="desktopNav">
+          <li><a href="#about" data-i18n="nav.about">Profil</a></li>
+          <li><a href="#flashcards" data-i18n="nav.works">Karya</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Keahlian</a></li>
+          <li><a href="#timeline" data-i18n="nav.timeline">Timeline</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn-pill" href="#contact">
+          <span data-i18n="nav.cta">Hubungi Saya</span>
+          <span class="btn-pill-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about" data-i18n="nav.about">Profil</a>
+      <a href="#flashcards" data-i18n="nav.works">Karya</a>
+      <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+      <a href="#timeline" data-i18n="nav.timeline">Timeline</a>
+      <a href="#contact" data-i18n="nav.contact">Kontak</a>
+      <div class="mobile-drawer-utils">
+        <div class="lang-toggle" role="group" aria-label="Mobile language switcher">
+          <button type="button" class="active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn-pill sage" href="#contact" style="border-bottom:0;">
+          <span data-i18n="nav.cta">Hubungi Saya</span>
+          <span class="btn-pill-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+    <!-- SECTION 01: HERO SHOWCASE CARD WITH KARELIA NORDIC SLATE & SCROLL PARALLAX -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-artwork">
+            <img src="/src/assets/images/hero_director_portrait_1796740114255.jpg" alt="Ilustrasi Potret Nur Abdullah Kholiq" loading="eager" referrerPolicy="no-referrer" />
+          </div>
+
+          <div class="botanical-ornament" data-scroll-drift="0.06" style="top:-70px; left:-60px; width:280px; height:280px;" aria-hidden="true">
+            <svg viewBox="0 0 200 200" stroke-width="1">
+              <circle cx="100" cy="100" r="32" />
+              <circle cx="100" cy="100" r="64" stroke-dasharray="4 4" />
+              <circle cx="100" cy="100" r="92" />
+              <path d="M100 8v184M8 100h184M35 35l130 130M165 35L35 165" />
+            </svg>
+          </div>
+
+          <div class="hero-top-content">
+            <div data-reveal="left">
+              <div class="hero-kicker" data-i18n="hero.kicker">Halo, Saya Nur Abdullah Kholiq</div>
+              <h1 class="hero-title" data-i18n="hero.title">Pharmacy &amp;<br />Creative Builder</h1>
+            </div>
+
+            <div class="hero-side-note" data-reveal="right">
+              <strong data-i18n="hero.noteTitle">Sains klinis bertemu narasi visual.</strong>
+              <p data-i18n="hero.noteText">
+                Mahasiswa S1 Farmasi Klinis (STIKes WDH), Kreator Konten Apotek, Host Live, dan Pengembang Aplikasi Edukasi Kesehatan.
+              </p>
+            </div>
+          </div>
+
+          <!-- Animated Live-Motion Trio filling middle Hero flow cleanly -->
+          <div class="hero-motion-strip" data-stagger>
+            <div class="motion-chip" data-stagger-item>
+              <span class="motion-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <g class="anim-capsule">
+                    <rect x="7" y="4" width="10" height="16" rx="5" />
+                    <path d="M7 12h10" />
+                  </g>
+                  <circle class="anim-bubble-1" cx="19" cy="14" r="1.2" fill="currentColor" stroke="none" />
+                  <circle class="anim-bubble-2" cx="4.5" cy="10" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <div class="motion-chip-copy">
+                <strong data-i18n="hero.m1.title">Obat &amp; Racikan Klinis</strong>
+                <span data-i18n="hero.m1.sub">ATTK · Resep · PIO &amp; DAGUSIBU</span>
+              </div>
+            </div>
+
+            <div class="motion-chip" data-stagger-item>
+              <span class="motion-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <g class="anim-code">
+                    <path d="M8 8l-4 4 4 4" />
+                    <path d="M16 8l4 4-4 4" />
+                    <path d="M13 6l-2 12" />
+                  </g>
+                  <rect class="anim-caret" x="19" y="16" width="2" height="5" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <div class="motion-chip-copy">
+                <strong data-i18n="hero.m2.title">Vibe Coding &amp; AI Web Apps</strong>
+                <span data-i18n="hero.m2.sub">Ruang Obat · TENSI CARE · Kalarma</span>
+              </div>
+            </div>
+
+            <div class="motion-chip" data-stagger-item>
+              <span class="motion-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="4" y="12" width="2.5" height="7" rx="1" class="anim-eq-1" fill="currentColor" stroke="none" />
+                  <rect x="8.5" y="7" width="2.5" height="12" rx="1" class="anim-eq-2" fill="currentColor" stroke="none" />
+                  <rect x="13" y="10" width="2.5" height="9" rx="1" class="anim-eq-3" fill="currentColor" stroke="none" />
+                  <path class="anim-wave-1" d="M18 9a4 4 0 0 1 0 6" />
+                  <path class="anim-wave-2" d="M20.2 6.8a7 7 0 0 1 0 10.4" />
+                </svg>
+              </span>
+              <div class="motion-chip-copy">
+                <strong data-i18n="hero.m3.title">Kreator Visual &amp; Live Host</strong>
+                <span data-i18n="hero.m3.sub">Canva · CapCut · Winfield BSD</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom 4-Column Numbered Rail -->
+          <div class="hero-rail" data-stagger>
+            <button class="hero-rail-btn" type="button" data-jump="#flashcards" data-stagger-item>
+              <span class="hero-rail-num">#01</span>
+              <span class="hero-rail-label" data-i18n="rail.1.title">Farmasi Klinis</span>
+              <span class="hero-rail-sub" data-i18n="rail.1.sub">ATTK &amp; Informasi Obat (PIO)</span>
+            </button>
+            <button class="hero-rail-btn" type="button" data-jump="#projects" data-stagger-item>
+              <span class="hero-rail-num">#02</span>
+              <span class="hero-rail-label" data-i18n="rail.2.title">Aplikasi Web &amp; Game</span>
+              <span class="hero-rail-sub" data-i18n="rail.2.sub">Ruang Obat, TENSI CARE &amp; Kalarma</span>
+            </button>
+            <button class="hero-rail-btn" type="button" data-jump="#flashcards" data-stagger-item>
+              <span class="hero-rail-num">#03</span>
+              <span class="hero-rail-label" data-i18n="rail.3.title">Kreasi Visual &amp; Video</span>
+              <span class="hero-rail-sub" data-i18n="rail.3.sub">Canva, CapCut &amp; Sastra Medis</span>
+            </button>
+            <button class="hero-rail-btn" type="button" data-jump="#timeline" data-stagger-item>
+              <span class="hero-rail-num">#04</span>
+              <span class="hero-rail-label" data-i18n="rail.4.title">Host Live &amp; E-Commerce</span>
+              <span class="hero-rail-sub" data-i18n="rail.4.sub">Winfield Properti &amp; Marketplace</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Karelia 4-Tone Color Band -->
+        <div class="karelia-band" data-reveal="up" aria-hidden="true">
+          <div class="karelia-band-cell">CLINICAL CARE</div>
+          <div class="karelia-band-cell">VISUAL CRAFT</div>
+          <div class="karelia-band-cell">HEALTH WEB APPS</div>
+          <div class="karelia-band-cell">LIVE BROADCAST</div>
+        </div>
+
+        <!-- Affiliation Strip -->
+        <div class="trust-strip" data-reveal="up">
+          <span class="trust-label" data-i18n="trust.label">Rekam Jejak &amp; Afiliasi Aktif</span>
+          <div class="trust-logos" data-stagger>
+            <span class="trust-item" data-stagger-item>
+              <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v5l-4.5 8.5A2 2 0 0 0 7.2 19.5h9.6a2 2 0 0 0 1.7-3L14 8V3" /></svg>
+              STIKes WDH (S1 Farmasi)
+            </span>
+            <span class="trust-item" data-stagger-item>
+              <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" /></svg>
+              Apotek LakuFarma
+            </span>
+            <span class="trust-item" data-stagger-item>
+              <svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" /><path d="M19 10v2a7 7 0 0 1-14 0v-2" /></svg>
+              Winfield Live Host
+            </span>
+            <span class="trust-item" data-stagger-item>
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M8 10l3 2-3 2M13 14h3" /></svg>
+              Vibe Coding Web Apps
+            </span>
+            <span class="trust-item" data-stagger-item>
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><circle cx="9.5" cy="10.5" r="1.5" /><path d="M21 16l-5-4-4 4-3-2.5L3 18" /></svg>
+              @breatodox_ Studio
+            </span>
+          </div>
+        </div>
+
+        <!-- Kinetic Editorial Discipline Ribbon -->
+        <div class="discipline-marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><rect x="8" y="4" width="8" height="16" rx="4" /><path d="M8 12h8" /></svg> Racikan Obat &amp; PIO Klinis</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v5l-4.5 8.5A2 2 0 0 0 7.2 19.5h9.6a2 2 0 0 0 1.7-3L14 8V3" /></svg> Ramuan Apothecary Kalarma Village</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12" /></svg> Vibe Coding &amp; AI Prototyping</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12 2.5-6h5" /></svg> Edukasi Hipertensi TENSI CARE</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="12" rx="2" /><path d="M17 10l4-2v8l-4-2" /></svg> Canva · CapCut · @lakufarma</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" /><path d="M19 10v2a7 7 0 0 1-14 0v-2" /></svg> Winfield Live Host &amp; S1 Farmasi</span>
+            <!-- Duplicate seamless track -->
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><rect x="8" y="4" width="8" height="16" rx="4" /><path d="M8 12h8" /></svg> Racikan Obat &amp; PIO Klinis</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v5l-4.5 8.5A2 2 0 0 0 7.2 19.5h9.6a2 2 0 0 0 1.7-3L14 8V3" /></svg> Ramuan Apothecary Kalarma Village</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12" /></svg> Vibe Coding &amp; AI Prototyping</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 4 12 2.5-6h5" /></svg> Edukasi Hipertensi TENSI CARE</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="12" rx="2" /><path d="M17 10l4-2v8l-4-2" /></svg> Canva · CapCut · @lakufarma</span>
+            <span class="marquee-item"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" /><path d="M19 10v2a7 7 0 0 1-14 0v-2" /></svg> Winfield Live Host &amp; S1 Farmasi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: ABOUT SPLIT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-left" data-reveal="left">
+            <div>
+              <div class="kicker" data-i18n="about.kicker">Tentang Saya</div>
+              <h2 class="about-headline" data-i18n="about.headline">
+                Farmasis.
+                <span>Kreator Visual.</span>
+                Pembangun Web.
+              </h2>
+              <p class="about-sub" data-i18n="about.sub">
+                Menjembatani ketepatan ilmu kefarmasian dengan komunikasi kreatif yang hangat dan mudah dipahami publik.
+              </p>
+              <p class="about-body" data-i18n="about.body">
+                Mahasiswa aktif S1 Farmasi Klinis &amp; Komunitas di STIKes Widya Dharma Husada (Ketua Kelas) dengan latar belakang SMK Farmasi Letris 2 dan pengalaman kerja nyata sebagai Asisten Tenaga Teknis Kefarmasian (ATTK) serta Content Creator di Apotek LakuFarma. Kini juga mengembangkan aplikasi web edukasi kesehatan interaktif seperti Ruang Obat dan TENSI CARE.
+              </p>
+              <div class="about-actions">
+                <a class="btn-pill sage" href="#projects">
+                  <span data-i18n="about.ctaWorks">Jelajahi Karya</span>
+                  <span class="btn-pill-arrow" aria-hidden="true">→</span>
+                </a>
+                <button class="btn-pill ghost" id="printCvBtn" type="button">
+                  <span data-i18n="about.ctaCv">Cetak / Simpan CV (PDF)</span>
+                  <span class="btn-pill-arrow" aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Compact 2x2 Animated Discipline Grid filling left column evenly -->
+            <div class="about-pillars-grid" data-stagger>
+              <div class="about-pillar-box" data-stagger-item>
+                <span class="motion-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <g class="anim-potion">
+                      <path d="M9 3h6M10 3v5l-4.2 8.2A2 2 0 0 0 7.6 19h8.8a2 2 0 0 0 1.8-2.8L14 8V3" />
+                      <path d="M7.5 14h9" />
+                    </g>
+                    <circle class="anim-bubble-1" cx="12" cy="11" r="1" fill="currentColor" stroke="none" />
+                    <circle class="anim-bubble-2" cx="14" cy="13" r="0.9" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="ab.p1.t">Obat &amp; Racikan</strong>
+                  <p data-i18n="ab.p1.d">ATTK LakuFarma (6 bln) &amp; Magang Apotek Granada.</p>
+                </div>
+              </div>
+
+              <div class="about-pillar-box" data-stagger-item>
+                <span class="motion-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <g class="anim-code">
+                      <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12" />
+                    </g>
+                    <rect class="anim-caret" x="19" y="16" width="2" height="5" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="ab.p2.t">Vibe Coding Web</strong>
+                  <p data-i18n="ab.p2.d">Ruang Obat, TENSI CARE &amp; Kalarma Village RPG.</p>
+                </div>
+              </div>
+
+              <div class="about-pillar-box" data-stagger-item>
+                <span class="motion-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="4" y="12" width="2.5" height="7" rx="1" class="anim-eq-1" fill="currentColor" stroke="none" />
+                    <rect x="9.5" y="7" width="2.5" height="12" rx="1" class="anim-eq-2" fill="currentColor" stroke="none" />
+                    <rect x="15" y="9" width="2.5" height="10" rx="1" class="anim-eq-3" fill="currentColor" stroke="none" />
+                    <circle cx="19" cy="6" r="1.4" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="ab.p3.t">Konten &amp; E-Commerce</strong>
+                  <p data-i18n="ab.p3.d">Canva/CapCut, 99+ Post IG &amp; 3 Marketplace.</p>
+                </div>
+              </div>
+
+              <div class="about-pillar-box" data-stagger-item>
+                <span class="motion-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 4a2.5 2.5 0 0 0-2.5 2.5v5a2.5 2.5 0 0 0 5 0v-5A2.5 2.5 0 0 0 12 4z" />
+                    <path d="M7.5 11.5a4.5 4.5 0 0 0 9 0M12 16v4" />
+                    <path class="anim-wave-1" d="M4.5 9a8 8 0 0 0 0 5" />
+                    <path class="anim-wave-2" d="M19.5 9a8 8 0 0 1 0 5" />
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="ab.p4.t">Live Host &amp; Sastra</strong>
+                  <p data-i18n="ab.p4.d">Winfield BSD, Ketua Kelas &amp; 31 Karya @breatodox_.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-portrait-card" data-reveal="zoom">
+            <img src="/src/assets/images/about_pharmacist_portrait_1796740114657.jpg" alt="Ilustrasi Nur Abdullah mengenakan jas laboratorium farmasi" loading="lazy" referrerPolicy="no-referrer" />
+            <div class="portrait-caption-bar">
+              <div>
+                <strong>Nur Abdullah Kholiq</strong>
+                <span data-i18n="about.captionRole">S1 Farmasi · STIKes WDH (2023—2027)</span>
+              </div>
+              <span class="mono">ID · TNG</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: INTERACTIVE 3-CARD FLASHCARDS ("BEHIND THE WORKS") -->
+    <section class="section" id="flashcards">
+      <div class="container">
+        <div class="section-head-split" data-reveal="up">
+          <div>
+            <div class="kicker" data-i18n="fc.kicker">Di Balik Karya · Flashcard Interaktif</div>
+            <h2 class="section-title" data-i18n="fc.title">Tiga Pilar keahlian dalam Kartu Ringkas</h2>
+          </div>
+          <p class="section-lead" data-i18n="fc.lead">
+            Klik tombol putar pada setiap kartu flashcard untuk membaca detail pengalaman, alat kerja, dan dampaknya secara ringkas.
+          </p>
+        </div>
+
+        <div class="flashcard-trio" data-reveal="up" data-stagger>
+          <!-- Flashcard 01: Pharmacy -->
+          <div class="flashcard" data-stagger-item>
+            <div class="flashcard-inner">
+              <div class="flashcard-face flashcard-front">
+                <img src="/src/assets/images/flashcard_pharmacy_care_1796740113022.jpg" alt="Ilustrasi Meja Pelayanan Farmasi" loading="lazy" referrerPolicy="no-referrer" />
+                <div class="flashcard-scrim"></div>
+                <div class="flashcard-front-body">
+                  <span class="flashcard-tag">01 · CLINICAL PHARMACY</span>
+                  <h3 data-i18n="fc.1.title">Praktik Kefarmasian &amp; PIO</h3>
+                  <p data-i18n="fc.1.front">Pelayanan resep, peracikan obat, dan edukasi pasien di apotek.</p>
+                  <button class="flip-trigger" type="button" data-flip data-i18n="fc.flipBtn">Putar Flashcard ↻</button>
+                </div>
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <div>
+                  <div class="flashcard-back-head">
+                    <h4 data-i18n="fc.1.title">Praktik Kefarmasian &amp; PIO</h4>
+                    <span class="icon-badge" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v5l-4.5 8.5A2 2 0 0 0 7.2 19.5h9.6a2 2 0 0 0 1.7-3L14 8V3" /></svg>
+                    </span>
+                  </div>
+                  <ul class="flashcard-points">
+                    <li data-i18n="fc.1.p1">ATTK Apotek LakuFarma (6 bulan): pelayanan resep dokter, peracikan, dan stok harian.</li>
+                    <li data-i18n="fc.1.p2">Magang Asisten Apoteker di Apotek Granada di bawah supervisi Apoteker.</li>
+                    <li data-i18n="fc.1.p3">Pelayanan Informasi Obat (PIO) yang jelas, akurat, dan ramah bagi pasien.</li>
+                  </ul>
+                </div>
+                <div class="flashcard-back-foot">
+                  <span class="mono" style="font-size:0.7rem; color:var(--accent-mist);">SMK FARMASI · STIKES WDH</span>
+                  <button class="flip-trigger" type="button" data-flip data-i18n="fc.backBtn">Kembali ↺</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flashcard 02: Content & Live Studio -->
+          <div class="flashcard" data-stagger-item>
+            <div class="flashcard-inner">
+              <div class="flashcard-face flashcard-front">
+                <img src="/src/assets/images/flashcard_creative_studio_1796740115574.jpg" alt="Ilustrasi Studio Konten & Kamera" loading="lazy" referrerPolicy="no-referrer" />
+                <div class="flashcard-scrim"></div>
+                <div class="flashcard-front-body">
+                  <span class="flashcard-tag">02 · CREATIVE &amp; LIVE</span>
+                  <h3 data-i18n="fc.2.title">Konten Kreatif &amp; Host Live</h3>
+                  <p data-i18n="fc.2.front">Produksi visual Canva/CapCut, media sosial apotek, &amp; siaran properti.</p>
+                  <button class="flip-trigger" type="button" data-flip data-i18n="fc.flipBtn">Putar Flashcard ↻</button>
+                </div>
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <div>
+                  <div class="flashcard-back-head">
+                    <h4 data-i18n="fc.2.title">Konten Kreatif &amp; Host Live</h4>
+                    <span class="icon-badge" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="12" rx="2" /><path d="M17 10l4-2v8l-4-2" /></svg>
+                    </span>
+                  </div>
+                  <ul class="flashcard-points">
+                    <li data-i18n="fc.2.p1">Content Creator Apotek LakuFarma (9 bulan): 99+ feed IG &amp; video TikTok edukatif.</li>
+                    <li data-i18n="fc.2.p2">Operasional penuh toko daring di TikTok Shop, Shopee, dan Tokopedia.</li>
+                    <li data-i18n="fc.2.p3">Host Live Streaming Properti PT Analis Properti Indonesia (Winfield BSD).</li>
+                  </ul>
+                </div>
+                <div class="flashcard-back-foot">
+                  <span class="mono" style="font-size:0.7rem; color:var(--accent-mist);">CANVA · CAPCUT · LIVE HOST</span>
+                  <button class="flip-trigger" type="button" data-flip data-i18n="fc.backBtn">Kembali ↺</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flashcard 03: Web Apps & Interactive -->
+          <div class="flashcard" data-stagger-item>
+            <div class="flashcard-inner">
+              <div class="flashcard-face flashcard-front">
+                <img src="/src/assets/images/flashcard_web_apps_1796740114128.jpg" alt="Ilustrasi Pengembangan Aplikasi Web Kesehatan" loading="lazy" referrerPolicy="no-referrer" />
+                <div class="flashcard-scrim"></div>
+                <div class="flashcard-front-body">
+                  <span class="flashcard-tag">03 · WEB &amp; AI PROTOTYPING</span>
+                  <h3 data-i18n="fc.3.title">Aplikasi Web &amp; Game Edukasi</h3>
+                  <p data-i18n="fc.3.front">Membangun Ruang Obat, TENSI CARE, dan game Kalarma Village.</p>
+                  <button class="flip-trigger" type="button" data-flip data-i18n="fc.flipBtn">Putar Flashcard ↻</button>
+                </div>
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <div>
+                  <div class="flashcard-back-head">
+                    <h4 data-i18n="fc.3.title">Aplikasi Web &amp; Game Edukasi</h4>
+                    <span class="icon-badge" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12" /></svg>
+                    </span>
+                  </div>
+                  <ul class="flashcard-points">
+                    <li data-i18n="fc.3.p1">Ruang Obat: cek 6 titik label resmi obat, Studio 3D kemasan &amp; kuis DAGUSIBU.</li>
+                    <li data-i18n="fc.3.p2">TENSI CARE: 6 modul hipertensi, 6+ kelas obat, rujukan Kemenkes/PERHI/WHO.</li>
+                    <li data-i18n="fc.3.p3">Kalarma Village: game petualangan desa apotek cozy dengan progres XP &amp; audio.</li>
+                  </ul>
+                </div>
+                <div class="flashcard-back-foot">
+                  <span class="mono" style="font-size:0.7rem; color:var(--accent-mist);">3 INTERACTIVE WEB APPS</span>
+                  <button class="flip-trigger" type="button" data-flip data-i18n="fc.backBtn">Kembali ↺</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: 3-COLUMN CAPABILITY TIERS (Karelia Slate Mist Center Panel) -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head-split" data-reveal="up">
+          <div>
+            <div class="kicker" data-i18n="skills.kicker">Kompetensi Terpadu</div>
+            <h2 class="section-title" data-i18n="skills.title">Keahlian Siap Pakai di Setiap Peran</h2>
+          </div>
+          <p class="section-lead" data-i18n="skills.lead">
+            Tiga kelompok kapabilitas utama yang teruji dari ruang apotek hingga produksi media dan prototipe web.
+          </p>
+        </div>
+
+        <div class="tiers-grid" data-reveal="up" data-stagger>
+          <article class="tier-card" data-stagger-item>
+            <div>
+              <div class="tier-head-row">
+                <span class="tier-label">01 · KLINIS</span>
+                <span class="motion-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <g class="anim-capsule">
+                      <rect x="7" y="4" width="10" height="16" rx="5" />
+                      <path d="M7 12h10" />
+                    </g>
+                    <circle class="anim-bubble-1" cx="19" cy="14" r="1.1" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+              </div>
+              <h3 data-i18n="tier.1.title">Pelayanan Kefarmasian</h3>
+              <p class="tier-desc" data-i18n="tier.1.desc">Ketelitian prosedur resep, keamanan obat, dan administrasi operasional apotek.</p>
+            </div>
+            <ul class="tier-list">
+              <li data-i18n="tier.1.i1">Dispensing resep &amp; peracikan obat</li>
+              <li data-i18n="tier.1.i2">Pelayanan Informasi Obat (PIO)</li>
+              <li data-i18n="tier.1.i3">Pengelolaan stok &amp; penerimaan produk</li>
+              <li data-i18n="tier.1.i4">Standar keselamatan lab &amp; DAGUSIBU</li>
+            </ul>
+            <a class="btn-pill ghost" href="#timeline">
+              <span data-i18n="tier.cta">Lihat Pengalaman</span>
+              <span class="btn-pill-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="tier-card featured" data-stagger-item>
+            <div class="botanical-ornament" data-scroll-drift="-0.04" style="top:-36px; right:-42px; width:210px; height:210px; opacity:0.16;" aria-hidden="true">
+              <svg viewBox="0 0 200 200" stroke-width="1.2">
+                <circle cx="100" cy="100" r="24" />
+                <circle cx="100" cy="100" r="52" stroke-dasharray="3 3" />
+                <circle cx="100" cy="100" r="84" />
+                <path d="M100 10v180M10 100h180M36 36l128 128M164 36L36 164" />
+              </svg>
+            </div>
+            <div style="position:relative; z-index:2;">
+              <div class="tier-head-row">
+                <span class="tier-label">02 · VIBE CODING &amp; KONTEN</span>
+                <span class="motion-icon-box" style="background:rgba(239,243,242,0.12); border-color:rgba(239,243,242,0.28); color:#EFF3F2;" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <g class="anim-code">
+                      <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12" />
+                    </g>
+                    <rect class="anim-caret" x="19" y="16" width="2" height="5" fill="currentColor" stroke="none" />
+                  </svg>
+                </span>
+              </div>
+              <h3 data-i18n="tier.2.title">Konten Visual &amp; Aplikasi Web</h3>
+              <p class="tier-desc" data-i18n="tier.2.desc">Mengubah materi kesehatan kompleks menjadi desain, video pendek, dan aplikasi interaktif.</p>
+            </div>
+            <ul class="tier-list" style="position:relative; z-index:2;">
+              <li data-i18n="tier.2.i1">Vibe coding Ruang Obat, TENSI CARE &amp; Kalarma Village</li>
+              <li data-i18n="tier.2.i2">Desain Canva &amp; editing video pendek CapCut</li>
+              <li data-i18n="tier.2.i3">Manajemen media sosial Instagram &amp; TikTok</li>
+              <li data-i18n="tier.2.i4">Operasional TikTok Shop, Shopee &amp; Tokopedia</li>
+            </ul>
+            <a class="btn-pill" href="#projects" style="position:relative; z-index:2;">
+              <span data-i18n="tier.2.cta">Buka Karya Pilihan</span>
+              <span class="btn-pill-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="tier-card" data-stagger-item>
+            <div>
+              <div class="tier-head-row">
+                <span class="tier-label">03 · KOMUNIKASI</span>
+                <span class="motion-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 4a2.5 2.5 0 0 0-2.5 2.5v5a2.5 2.5 0 0 0 5 0v-5A2.5 2.5 0 0 0 12 4z" />
+                    <path d="M7.5 11.5a4.5 4.5 0 0 0 9 0M12 16v4" />
+                    <path class="anim-wave-1" d="M4.5 9a8 8 0 0 0 0 5" />
+                    <path class="anim-wave-2" d="M19.5 9a8 8 0 0 1 0 5" />
+                  </svg>
+                </span>
+              </div>
+              <h3 data-i18n="tier.3.title">Siaran Langsung &amp; Kepemimpinan</h3>
+              <p class="tier-desc" data-i18n="tier.3.desc">Komunikasi publik yang meyakinkan di depan kamera maupun koordinasi tim.</p>
+            </div>
+            <ul class="tier-list">
+              <li data-i18n="tier.3.i1">Host Live Streaming Properti (Winfield BSD)</li>
+              <li data-i18n="tier.3.i2">Penyusunan naskah presentasi interaktif</li>
+              <li data-i18n="tier.3.i3">Ketua Kelas S1 Farmasi STIKes WDH</li>
+              <li data-i18n="tier.3.i4">Hospitality &amp; layanan pelanggan sigap</li>
+            </ul>
+            <a class="btn-pill ghost" href="#contact">
+              <span data-i18n="tier.3.cta">Ajak Kolaborasi</span>
+              <span class="btn-pill-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: 2x2 FEATURED PROJECT FLASHCARDS + ARCHIVE PROOF GALLERY -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head-split" data-reveal>
+          <div>
+            <div class="kicker" data-i18n="proj.kicker">Galeri Karya &amp; Aplikasi</div>
+            <h2 class="section-title" data-i18n="proj.title">Proyek Pilihan &amp; Bukti Karya</h2>
+          </div>
+          <p class="section-lead" data-i18n="proj.lead">
+            Klik kartu mana saja untuk melihat pratinjau lengkap beserta tampilan aplikasi asli dan tautan langsung.
+          </p>
+        </div>
+
+        <div class="filter-bar" data-reveal>
+          <div class="filter-tabs" role="tablist" aria-label="Filter portofolio">
+            <button class="filter-tab active" type="button" data-filter="featured" data-i18n="filter.featured">Karya Utama (4)</button>
+            <button class="filter-tab" type="button" data-filter="web" data-i18n="filter.web">Aplikasi Web (3)</button>
+            <button class="filter-tab" type="button" data-filter="proofs" data-i18n="filter.proofs">Bukti &amp; Arsip Repo</button>
+          </div>
+          <span class="filter-count mono" id="projectCount">04 CARDS</span>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" data-reveal="up" data-stagger>
+          <!-- 4 Cohesive Main Flashcards (Matching Folioblox 2x2 Grid) -->
+          <button
+            class="project-card"
+            type="button"
+            data-stagger-item
+            data-category="featured web"
+            data-img="/src/assets/images/flashcard_pharmacy_care_1796740113022.jpg"
+            data-proof-img="/assets/aistudio/image_cd0732f4.png"
+            data-cat-label="Web App · Farmasi Klinis"
+            data-cat-label-en="Web App · Clinical Pharmacy"
+            data-title="Ruang Obat (Kalarma Obat)"
+            data-role="Peran: Perancang Materi Klinis, UI/UX &amp; Prototipe Web · Rujukan BPOM &amp; Kemenkes"
+            data-role-en="Role: Clinical Content Architect, UI/UX &amp; Web Prototype · BPOM &amp; Kemenkes"
+            data-desc="Aplikasi web edukasi farmasi klinis dan komunitas untuk mengenali 6 titik label resmi obat (golongan, dosis, ED/BUD, NIE BPOM), Studio 3D kemasan obat, Lemari Obat digital, serta latihan prinsip DAGUSIBU."
+            data-desc-en="Clinical pharmacy web app featuring a 6-point official medication label checker, 3D packaging studio, personal medicine cabinet, and interactive DAGUSIBU quizzes."
+            data-link="https://ai.studio/apps/6e2fa72e-42aa-4451-a313-a0d526d60eeb"
+          >
+            <div class="project-thumb">
+              <span class="thumb-motion-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <g class="anim-capsule">
+                    <rect x="7" y="4" width="10" height="16" rx="5" />
+                    <path d="M7 12h10" />
+                  </g>
+                </svg>
+              </span>
+              <img src="/src/assets/images/flashcard_pharmacy_care_1796740113022.jpg" alt="Ilustrasi Proyek Ruang Obat" loading="lazy" referrerPolicy="no-referrer" />
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">WEB APP · CLINICAL PHARMACY</span>
+              <h3>Ruang Obat (Kalarma Obat)</h3>
+              <p data-i18n="proj.1.desc">Cek 6 titik label resmi obat, Studio 3D kemasan, Lemari Obat digital, dan kuis DAGUSIBU.</p>
+              <div class="project-foot">
+                <span class="project-metric">BPOM · Kemenkes</span>
+                <span class="btn-pill sage" style="min-height:32px; padding:0.2rem 0.25rem 0.2rem 0.85rem; font-size:0.74rem;">
+                  <span data-i18n="card.view">Lihat</span>
+                  <span class="btn-pill-arrow" style="width:22px; height:22px; font-size:0.75rem;">→</span>
+                </span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            class="project-card"
+            type="button"
+            data-stagger-item
+            data-category="featured web"
+            data-img="/src/assets/images/flashcard_web_apps_1796740114128.jpg"
+            data-proof-img="/assets/aistudio/image_9f7908d6.png"
+            data-cat-label="Web App · Edukasi Hipertensi"
+            data-cat-label-en="Web App · Hypertension Care"
+            data-title="TENSI CARE"
+            data-role="Peran: Kurator Edukasi Hipertensi &amp; Pembangun Web · 6 Modul &amp; 4 Pedoman Resmi"
+            data-role-en="Role: Hypertension Content Curator &amp; Web Builder · 6 Modules &amp; 4 Clinical Guidelines"
+            data-desc="Platform edukasi hipertensi dan farmasi klinis dengan 6 modul pembelajaran terstruktur, panduan 6+ golongan obat antihipertensi, rujukan Kemenkes/PERHI/WHO/BPOM, video panduan, dan pemantau tekanan darah."
+            data-desc-en="Hypertension education web platform offering 6 learning modules, guides to 6+ antihypertensive drug classes, 4 clinical guidelines, video guides, and blood pressure tracking."
+            data-link="https://ai.studio/apps/91ec9a80-3101-461c-ac92-c0a735c8ad57"
+          >
+            <div class="project-thumb">
+              <span class="thumb-motion-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path class="anim-ecg" d="M2 12h4l2.5-6 4 12 2.5-6H22" />
+                </svg>
+              </span>
+              <img src="/src/assets/images/flashcard_web_apps_1796740114128.jpg" alt="Ilustrasi Proyek TENSI CARE" loading="lazy" referrerPolicy="no-referrer" />
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">WEB APP · HYPERTENSION CARE</span>
+              <h3>TENSI CARE</h3>
+              <p data-i18n="proj.2.desc">6 modul edukasi hipertensi, panduan 6+ kelas obat antihipertensi, serta pemantau tensi.</p>
+              <div class="project-foot">
+                <span class="project-metric">PERHI · WHO · BPOM</span>
+                <span class="btn-pill sage" style="min-height:32px; padding:0.2rem 0.25rem 0.2rem 0.85rem; font-size:0.74rem;">
+                  <span data-i18n="card.view">Lihat</span>
+                  <span class="btn-pill-arrow" style="width:22px; height:22px; font-size:0.75rem;">→</span>
+                </span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            class="project-card"
+            type="button"
+            data-stagger-item
+            data-category="featured web"
+            data-img="/src/assets/images/flashcard_creative_studio_1796740115574.jpg"
+            data-proof-img="/assets/aistudio/image_ca912800.png"
+            data-cat-label="Game Web · Cozy Fantasy Adventure"
+            data-cat-label-en="Web Game · Cozy Fantasy Adventure"
+            data-title="Kalarma Village"
+            data-role="Peran: Konseptor Dunia Apotek Fantasi, UI Game &amp; Audio Interaktif"
+            data-role-en="Role: Apothecary World Designer, Game UI &amp; Audio Integration"
+            data-desc="Game petualangan web bertema desa apotek fantasi yang nyaman (Cozy Fantasy Adventure) dengan pemilihan karakter, progres XP dan simpanan permainan, serta kontrol musik latar interaktif."
+            data-desc-en="Cozy fantasy apothecary village adventure web game featuring character selection, XP/save progression, and interactive ambient audio controls."
+            data-link="https://ai.studio/apps/5273e0a4-d08a-4cb0-afe9-79a9638c4e9a"
+          >
+            <div class="project-thumb">
+              <span class="thumb-motion-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <g class="anim-potion">
+                    <path d="M9 3h6M10 3v5l-4.2 8.2A2 2 0 0 0 7.6 19h8.8a2 2 0 0 0 1.8-2.8L14 8V3" />
+                    <path d="M7.5 14h9" />
+                  </g>
+                  <circle class="anim-bubble-1" cx="12" cy="11" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <img src="/src/assets/images/flashcard_creative_studio_1796740115574.jpg" alt="Ilustrasi Studio Kreatif Kalarma Village" loading="lazy" referrerPolicy="no-referrer" />
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">WEB GAME · COZY FANTASY</span>
+              <h3>Kalarma Village</h3>
+              <p data-i18n="proj.3.desc">Game petualangan desa apotek fantasi dengan sistem pemilihan karakter &amp; progres XP.</p>
+              <div class="project-foot">
+                <span class="project-metric">Interactive Web RPG</span>
+                <span class="btn-pill sage" style="min-height:32px; padding:0.2rem 0.25rem 0.2rem 0.85rem; font-size:0.74rem;">
+                  <span data-i18n="card.view">Lihat</span>
+                  <span class="btn-pill-arrow" style="width:22px; height:22px; font-size:0.75rem;">→</span>
+                </span>
+              </div>
+            </div>
+          </button>
+
+          <button
+            class="project-card"
+            type="button"
+            data-stagger-item
+            data-category="featured"
+            data-img="/src/assets/images/flashcard_archive_journal_1796740116092.jpg"
+            data-proof-img="./assets/laku-instagram-proof.png"
+            data-cat-label="Media Sosial &amp; Jurnal Visual"
+            data-cat-label-en="Social Media &amp; Visual Journal"
+            data-title="LakuFarma &amp; Sastra Medis"
+            data-role="Peran: Content Creator, Desain Grafis &amp; Fotografer · 99+ Feed IG · 31 Karya @breatodox_"
+            data-role-en="Role: Content Creator, Graphic Designer &amp; Photographer · 99+ IG Posts · 31 Works"
+            data-desc="Kumpulan kampanye edukasi kesehatan Instagram @lakufarma, video pendek TikTok @lakufarmaa, serta karya literasi medis &amp; fotografi alam di @breatodox_ dan @nurabdullahkholiq_."
+            data-desc-en="Health education campaigns for Apotek LakuFarma across Instagram and TikTok alongside medical-literature visual storytelling at @breatodox_."
+            data-link="https://www.instagram.com/lakufarma?igsh=MXNudWpucXZ0OTRmZQ=="
+          >
+            <div class="project-thumb">
+              <span class="thumb-motion-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="4" y="12" width="2.5" height="7" rx="1" class="anim-eq-1" fill="currentColor" stroke="none" />
+                  <rect x="9.5" y="7" width="2.5" height="12" rx="1" class="anim-eq-2" fill="currentColor" stroke="none" />
+                  <rect x="15" y="10" width="2.5" height="9" rx="1" class="anim-eq-3" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <img src="/src/assets/images/flashcard_archive_journal_1796740116092.jpg" alt="Ilustrasi Jurnal Visual & Sastra Medis" loading="lazy" referrerPolicy="no-referrer" />
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">SOCIAL MEDIA · EDITORIAL</span>
+              <h3>LakuFarma &amp; Sastra Medis</h3>
+              <p data-i18n="proj.4.desc">Kampanye visual Apotek LakuFarma (IG &amp; TikTok) serta narasi @breatodox_.</p>
+              <div class="project-foot">
+                <span class="project-metric">99 Posts · 31 Works</span>
+                <span class="btn-pill sage" style="min-height:32px; padding:0.2rem 0.25rem 0.2rem 0.85rem; font-size:0.74rem;">
+                  <span data-i18n="card.view">Lihat</span>
+                  <span class="btn-pill-arrow" style="width:22px; height:22px; font-size:0.75rem;">→</span>
+                </span>
+              </div>
+            </div>
+          </button>
+
+          <!-- Real Screenshot & Repo Archive Cards (Harmonized inside "Bukti & Arsip Repo") -->
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="/assets/aistudio/image_cd0732f4.png" data-cat-label="Bukti Aplikasi · Ruang Obat" data-cat-label-en="Live App Proof · Ruang Obat" data-title="Tampilan Ruang Obat" data-desc="Tangkapan layar antarmuka asli aplikasi web Ruang Obat (Kalarma Obat)." data-desc-en="Original live UI screenshot of the Ruang Obat web application." data-link="https://ai.studio/apps/6e2fa72e-42aa-4451-a313-a0d526d60eeb">
+            <div class="project-thumb toned"><img src="/assets/aistudio/image_cd0732f4.png" alt="Screenshot Ruang Obat" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">APP SCREENSHOT</span><h3>Tampilan Ruang Obat</h3><p data-i18n="proof.1.desc">Antarmuka edukasi label 6 titik obat &amp; Lemari Obat.</p><div class="project-foot"><span class="project-metric">Live UI</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="/assets/aistudio/image_9f7908d6.png" data-cat-label="Bukti Aplikasi · TENSI CARE" data-cat-label-en="Live App Proof · TENSI CARE" data-title="Tampilan TENSI CARE" data-desc="Tangkapan layar antarmuka asli aplikasi web edukasi hipertensi TENSI CARE." data-desc-en="Original live UI screenshot of TENSI CARE hypertension web app." data-link="https://ai.studio/apps/91ec9a80-3101-461c-ac92-c0a735c8ad57">
+            <div class="project-thumb toned"><img src="/assets/aistudio/image_9f7908d6.png" alt="Screenshot TENSI CARE" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">APP SCREENSHOT</span><h3>Tampilan TENSI CARE</h3><p data-i18n="proof.2.desc">Navigasi modul hipertensi &amp; panduan antihipertensi.</p><div class="project-foot"><span class="project-metric">Live UI</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="/assets/aistudio/image_ca912800.png" data-cat-label="Bukti Aplikasi · Kalarma Village" data-cat-label-en="Live Game Proof · Kalarma Village" data-title="Tampilan Kalarma Village" data-desc="Tangkapan layar menu utama game web interaktif Kalarma Village." data-desc-en="Original live title screen of the Kalarma Village web game." data-link="https://ai.studio/apps/5273e0a4-d08a-4cb0-afe9-79a9638c4e9a">
+            <div class="project-thumb toned"><img src="/assets/aistudio/image_ca912800.png" alt="Screenshot Kalarma Village" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">GAME SCREENSHOT</span><h3>Tampilan Kalarma Village</h3><p data-i18n="proof.3.desc">Dunia petualangan apotek fantasi dengan sistem XP.</p><div class="project-foot"><span class="project-metric">Live Game</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="./assets/laku-instagram-proof.png" data-cat-label="Bukti Feed · Instagram" data-cat-label-en="Social Proof · Instagram" data-title="Feed @lakufarma" data-desc="Tangkapan layar profil Instagram resmi Apotek LakuFarma dengan 99+ kiriman edukatif." data-desc-en="Official Instagram profile of Apotek LakuFarma with 99+ educational posts." data-link="https://www.instagram.com/lakufarma?igsh=MXNudWpucXZ0OTRmZQ==">
+            <div class="project-thumb toned"><img src="./assets/laku-instagram-proof.png" alt="Bukti Instagram @lakufarma" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">SOCIAL PROOF</span><h3>Instagram @lakufarma</h3><p data-i18n="proof.4.desc">99+ konten edukasi farmasi &amp; kampanye promosi apotek.</p><div class="project-foot"><span class="project-metric">Apotek LakuFarma</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="./assets/laku-tiktok-proof.png" data-cat-label="Bukti Video · TikTok" data-cat-label-en="Social Proof · TikTok" data-title="TikTok @lakufarmaa" data-desc="Arsip profil TikTok resmi Apotek LakuFarma dengan puluhan ribu penayangan dan TikTok Shop." data-desc-en="Official TikTok showcase for Apotek LakuFarma reaching tens of thousands of views." data-link="https://www.tiktok.com/@lakufarmaa?_r=1&amp;_t=ZS-98UubqKirVS">
+            <div class="project-thumb toned"><img src="./assets/laku-tiktok-proof.png" alt="Bukti TikTok @lakufarmaa" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">SHORT VIDEO PROOF</span><h3>TikTok @lakufarmaa</h3><p data-i18n="proof.5.desc">5.2K+ likes pada konten edukasi obat singkat.</p><div class="project-foot"><span class="project-metric">CapCut · TikTok Shop</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="./assets/personal-instagram-creative-proof.jpg" data-cat-label="Bukti Karya · @breatodox_" data-cat-label-en="Creative Archive · @breatodox_" data-title="Sastra Medis @breatodox_" data-desc="Arsip akun Instagram karya kreatif literasi medis &amp; visual editorial." data-desc-en="Archive of @breatodox_ combining medical literacy and editorial typography." data-link="https://www.instagram.com/breatodox_">
+            <div class="project-thumb toned"><img src="./assets/personal-instagram-creative-proof.jpg" alt="Bukti @breatodox_" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">CREATIVE ARCHIVE</span><h3>Sastra Medis (@breatodox_)</h3><p data-i18n="proof.6.desc">31 karya visual &amp; narasi sastra medis.</p><div class="project-foot"><span class="project-metric">31 Works</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="./assets/personal-instagram-proof.jpg" data-cat-label="Bukti Personal · Fotografi" data-cat-label-en="Personal Archive · Photography" data-title="@nurabdullahkholiq_" data-desc="Jurnal fotografi alam, catatan visual harian, dan kontributor Shutterstock." data-desc-en="Personal Instagram journal showcasing nature photography and Shutterstock work." data-link="https://www.instagram.com/nurabdullahkholiq_">
+            <div class="project-thumb toned"><img src="./assets/personal-instagram-proof.jpg" alt="Bukti @nurabdullahkholiq_" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">PHOTOGRAPHY</span><h3>@nurabdullahkholiq_</h3><p data-i18n="proof.7.desc">Jurnal fotografi &amp; portofolio kontributor Shutterstock.</p><div class="project-foot"><span class="project-metric">6.4K+ Views</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+
+          <button class="project-card" type="button" data-stagger-item data-category="proofs" data-img="./assets/embedded-07.webp" data-cat-label="Arsip Kolase · Repo" data-cat-label-en="Repo Archive · Collage" data-title="Kolase Karya Repo" data-desc="Arsip papan kolase desain &amp; fotografi dari repositori awal." data-desc-en="Original design & photography collage archived from the repository." data-link="https://www.instagram.com/breatodox_">
+            <div class="project-thumb toned"><img src="./assets/embedded-07.webp" alt="Arsip kolase karya" loading="lazy" referrerPolicy="no-referrer" /></div>
+            <div class="project-body"><span class="project-kicker">REPO ARCHIVE</span><h3>Kolase Karya Visual</h3><p data-i18n="proof.8.desc">Arsip kolase editorial dari repositori awal.</p><div class="project-foot"><span class="project-metric">Repo Asset</span><span class="mono" style="font-size:0.74rem; color:var(--accent-sage);" data-i18n="card.view">Lihat →</span></div></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: TIMELINE FLASHCARD ROWS (Expandable Milestones) -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-head-split" data-reveal="up">
+          <div>
+            <div class="kicker" data-i18n="tl.kicker">Perjalanan Pendidikan &amp; Karier</div>
+            <h2 class="section-title" data-i18n="tl.title">Linimasa &amp; Pengalaman Terbaru</h2>
+          </div>
+          <p class="section-lead" data-i18n="tl.lead">
+            Klik setiap baris linimasa untuk membuka detail peran, tanggung jawab, dan ilustrasi flashcard-nya.
+          </p>
+        </div>
+
+        <div class="timeline-rows" data-reveal="up" data-stagger>
+          <!-- Row 1 (Open by default) -->
+          <div class="timeline-row open" data-stagger-item>
+            <button class="timeline-trigger" type="button" aria-expanded="true">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v5l-4.5 8.5A2 2 0 0 0 7.2 19.5h9.6a2 2 0 0 0 1.7-3L14 8V3" /></svg>
+              </span>
+              <span class="timeline-head-copy">
+                <span data-i18n="tl.1.tag">Pendidikan Tinggi · Tangerang</span>
+                <strong data-i18n="tl.1.title">STIKes Widya Dharma Husada — S1 Farmasi Klinis &amp; Ketua Kelas</strong>
+                <p data-i18n="tl.1.sub">Pengembangan aplikasi edukasi farmasi &amp; koordinasi akademik mahasiswa.</p>
+              </span>
+              <span class="timeline-year">
+                <span class="timeline-year-badge">2023—2027</span>
+                <span>▾</span>
+              </span>
+            </button>
+            <div class="timeline-drawer">
+              <ul class="timeline-bullets">
+                <li data-i18n="tl.1.b1">Menjabat Ketua Kelas di program studi S1 Farmasi Klinis &amp; Komunitas (target lulus 2027).</li>
+                <li data-i18n="tl.1.b2">Merancang prototipe edukasi pasien berbasis web seperti Ruang Obat dan TENSI CARE.</li>
+              </ul>
+              <div class="timeline-drawer-media">
+                <img src="/src/assets/images/flashcard_web_apps_1796740114128.jpg" alt="Pengembangan Web Edukasi Farmasi" loading="lazy" referrerPolicy="no-referrer" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="timeline-row" data-stagger-item>
+            <button class="timeline-trigger" type="button" aria-expanded="false">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" /><path d="M19 10v2a7 7 0 0 1-14 0v-2" /></svg>
+              </span>
+              <span class="timeline-head-copy">
+                <span data-i18n="tl.2.tag">Penyiaran Properti · Winfield</span>
+                <strong data-i18n="tl.2.title">Host Live Streaming — PT Analis Properti Indonesia</strong>
+                <p data-i18n="tl.2.sub">Pemasaran interaktif kawasan BSD City &amp; Park Serpong Tangerang.</p>
+              </span>
+              <span class="timeline-year">
+                <span class="timeline-year-badge">2025—2026</span>
+                <span>▾</span>
+              </span>
+            </button>
+            <div class="timeline-drawer">
+              <ul class="timeline-bullets">
+                <li data-i18n="tl.2.b1">Menyusun naskah siaran langsung dan membawakan presentasi properti secara ekspresif dan komunikatif.</li>
+                <li data-i18n="tl.2.b2">Menjawab pertanyaan calon pembeli secara real-time untuk meningkatkan konversi prospek.</li>
+              </ul>
+              <div class="timeline-drawer-media">
+                <img src="/src/assets/images/flashcard_creative_studio_1796740115574.jpg" alt="Studio Host Live Streaming" loading="lazy" referrerPolicy="no-referrer" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="timeline-row" data-stagger-item>
+            <button class="timeline-trigger" type="button" aria-expanded="false">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M8 10h8M8 14h5" /></svg>
+              </span>
+              <span class="timeline-head-copy">
+                <span data-i18n="tl.3.tag">Digital &amp; E-Commerce · 9 Bulan</span>
+                <strong data-i18n="tl.3.title">Content Creator &amp; Social Media Manager — Apotek LakuFarma</strong>
+                <p data-i18n="tl.3.sub">Produksi konten edukasi Canva/CapCut &amp; pengelolaan 3 kanal marketplace.</p>
+              </span>
+              <span class="timeline-year">
+                <span class="timeline-year-badge">9 BULAN</span>
+                <span>▾</span>
+              </span>
+            </button>
+            <div class="timeline-drawer">
+              <ul class="timeline-bullets">
+                <li data-i18n="tl.3.b1">Mengelola akun Instagram @lakufarma (99+ feed edukatif) dan TikTok @lakufarmaa hingga puluhan ribu views.</li>
+                <li data-i18n="tl.3.b2">Mengoperasikan katalog serta promosi toko daring apotek di TikTok Shop, Shopee, dan Tokopedia.</li>
+              </ul>
+              <div class="timeline-drawer-media">
+                <img src="/src/assets/images/flashcard_archive_journal_1796740116092.jpg" alt="Produksi Konten Digital Apotek" loading="lazy" referrerPolicy="no-referrer" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="timeline-row" data-stagger-item>
+            <button class="timeline-trigger" type="button" aria-expanded="false">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" /></svg>
+              </span>
+              <span class="timeline-head-copy">
+                <span data-i18n="tl.4.tag">Operasional Apotek · 6 Bulan</span>
+                <strong data-i18n="tl.4.title">Asisten Tenaga Teknis Kefarmasian (ATTK) — Apotek LakuFarma</strong>
+                <p data-i18n="tl.4.sub">Pelayanan resep dokter, peracikan, PIO pasien &amp; administrasi stok.</p>
+              </span>
+              <span class="timeline-year">
+                <span class="timeline-year-badge">6 BULAN</span>
+                <span>▾</span>
+              </span>
+            </button>
+            <div class="timeline-drawer">
+              <ul class="timeline-bullets">
+                <li data-i18n="tl.4.b1">Menyiapkan dan meracik obat sesuai resep dokter serta memberikan Pelayanan Informasi Obat (PIO).</li>
+                <li data-i18n="tl.4.b2">Mengelola penerimaan produk, kartu stok, dan administrasi penjualan apotek langsung maupun daring.</li>
+              </ul>
+              <div class="timeline-drawer-media">
+                <img src="/src/assets/images/flashcard_pharmacy_care_1796740113022.jpg" alt="Praktik ATTK Apotek" loading="lazy" referrerPolicy="no-referrer" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 5 -->
+          <div class="timeline-row" data-stagger-item>
+            <button class="timeline-trigger" type="button" aria-expanded="false">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></svg>
+              </span>
+              <span class="timeline-head-copy">
+                <span data-i18n="tl.5.tag">Fondasi &amp; Hospitality</span>
+                <strong data-i18n="tl.5.title">SMK Letris 2 Farmasi · Magang Apotek Granada · Orbit Brasserie</strong>
+                <p data-i18n="tl.5.sub">Fondasi peracikan farmasi menengah kejuruan &amp; kecepatan layanan F&amp;B.</p>
+              </span>
+              <span class="timeline-year">
+                <span class="timeline-year-badge">2020—2023</span>
+                <span>▾</span>
+              </span>
+            </button>
+            <div class="timeline-drawer">
+              <ul class="timeline-bullets">
+                <li data-i18n="tl.5.b1">Lulusan SMK Letris 2 Jurusan Farmasi (2020—2023) &amp; praktik kerja industri di Apotek Granada (2022).</li>
+                <li data-i18n="tl.5.b2">Food &amp; Beverage Server di Orbit Brasserie (2023), melatih komunikasi cepat dan ketepatan layanan pelanggan.</li>
+              </ul>
+              <div class="timeline-drawer-media">
+                <img src="/src/assets/images/about_pharmacist_portrait_1796740114657.jpg" alt="Dasar Pendidikan Farmasi" loading="lazy" referrerPolicy="no-referrer" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: CONTACT & CREDENTIALS HUB -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head-split" data-reveal="up">
+          <div>
+            <div class="kicker" data-i18n="contact.kicker">Kolaborasi &amp; Kontak</div>
+            <h2 class="section-title" data-i18n="contact.title">Mari Terhubung &amp; Berkarya</h2>
+          </div>
+          <p class="section-lead" data-i18n="contact.lead">
+            Siap berkolaborasi untuk pelayanan kefarmasian, edukasi kesehatan digital, host live streaming, maupun pengembangan aplikasi web.
+          </p>
+        </div>
+
+        <div class="connect-grid">
+          <!-- Direct Contact Panel -->
+          <div class="panel-card" data-reveal="left">
+            <div>
+              <div class="kicker" data-i18n="contact.directKicker">Saluran Langsung</div>
+              <div class="contact-row">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+                </span>
+                <span class="contact-label">Email</span>
+                <a class="contact-val" href="mailto:snowypalter@gmail.com">snowypalter@gmail.com</a>
+                <div class="contact-actions">
+                  <button class="copy-chip" type="button" data-copy="snowypalter@gmail.com" data-i18n="contact.copy">Salin</button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg>
+                </span>
+                <span class="contact-label">WhatsApp</span>
+                <a class="contact-val mono" href="https://wa.me/6287824890792" target="_blank" rel="noopener noreferrer">087824890792</a>
+                <div class="contact-actions">
+                  <button class="copy-chip" type="button" data-copy="087824890792" data-i18n="contact.copy">Salin</button>
+                </div>
+              </div>
+
+              <a class="contact-row" href="https://www.linkedin.com/in/nur-abdullah-kholiq-905199295" target="_blank" rel="noopener noreferrer">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+                </span>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-val">Nur Abdullah Kholiq</span>
+                <span class="mono" style="color:var(--accent-sage);">↗</span>
+              </a>
+
+              <a class="contact-row" href="https://www.instagram.com/nurabdullahkholiq_" target="_blank" rel="noopener noreferrer">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" /></svg>
+                </span>
+                <span class="contact-label">Instagram</span>
+                <span class="contact-val">@nurabdullahkholiq_</span>
+                <span class="mono" style="color:var(--accent-sage);">↗</span>
+              </a>
+            </div>
+
+            <div class="panel-availability">
+              <div class="panel-availability-copy">
+                <strong data-i18n="contact.availTitle">Tangerang Selatan, Indonesia</strong>
+                <span data-i18n="contact.availSub">Terbuka untuk Apotek, Live Host &amp; Web App</span>
+              </div>
+              <a class="btn-pill ghost" href="https://wa.me/6287824890792" target="_blank" rel="noopener noreferrer" style="min-height:36px;">
+                <span data-i18n="contact.waCta">Chat WhatsApp</span>
+                <span class="btn-pill-arrow" style="width:24px; height:24px;" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Credentials & Quick Social Links -->
+          <div class="panel-card" data-reveal="right">
+            <div>
+              <div class="kicker" data-i18n="cred.kicker">Ringkasan Kredensial</div>
+              <div class="credentials-mini-grid">
+                <div class="cred-box">
+                  <span data-i18n="cred.1.tag">Universitas</span>
+                  <strong>STIKes WDH</strong>
+                  <p data-i18n="cred.1.sub">S1 Farmasi Klinis (2023—2027) · Ketua Kelas</p>
+                </div>
+                <div class="cred-box">
+                  <span data-i18n="cred.2.tag">Apotek LakuFarma</span>
+                  <strong>ATTK &amp; Digital</strong>
+                  <p><a href="https://www.instagram.com/lakufarma" target="_blank" rel="noopener noreferrer" style="color:var(--accent-sage);">@lakufarma</a> · <a href="https://www.tiktok.com/@lakufarmaa" target="_blank" rel="noopener noreferrer" style="color:var(--accent-sage);">@lakufarmaa</a></p>
+                </div>
+                <div class="cred-box">
+                  <span data-i18n="cred.3.tag">Studio Kreatif</span>
+                  <strong>Breatodox Studio</strong>
+                  <p><a href="https://www.instagram.com/breatodox_" target="_blank" rel="noopener noreferrer" style="color:var(--accent-sage);">@breatodox_ · 31 Karya ↗</a></p>
+                </div>
+                <div class="cred-box">
+                  <span data-i18n="cred.4.tag">Perangkat Utama</span>
+                  <strong>Canva · CapCut · Web</strong>
+                  <p data-i18n="cred.4.sub">Edukasi Kesehatan &amp; Prototipe AI</p>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center; justify-content:space-between; padding-top:0.5rem; border-top:1px solid var(--line-subtle);">
+              <button class="btn-pill ghost" id="shareBtn" type="button">
+                <span id="shareText" data-i18n="contact.share">Bagikan Portofolio</span>
+                <span class="btn-pill-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="btn-pill sage" id="printCvBtnFooter" type="button">
+                <span data-i18n="about.ctaCv">Cetak / Simpan CV (PDF)</span>
+                <span class="btn-pill-arrow" aria-hidden="true">↓</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Nur Abdullah Kholiq</span>
+      <span>Pharmacy × Digital Creative · © 2026</span>
+      <span>Tangerang, Indonesia</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Lightbox Modal with Artwork/Screenshot Toggle & Prev/Next -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lbClose" type="button" aria-label="Tutup pratinjau">×</button>
+      <div class="lightbox-media">
+        <img id="lbImg" src="/src/assets/images/flashcard_pharmacy_care_1796740113022.jpg" alt="" referrerPolicy="no-referrer" />
+        <div class="lightbox-proof-switch" id="lbProofSwitch">
+          <button class="proof-toggle-btn active" type="button" data-mode="art" data-i18n="modal.artMode">Ilustrasi Tema</button>
+          <button class="proof-toggle-btn" type="button" data-mode="proof" data-i18n="modal.proofMode">Tangkapan Asli</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <div>
+          <span class="kicker" id="lbCat">Category</span>
+          <h3 id="lbTitle">Project Title</h3>
+          <p id="lbDesc"></p>
+          <div class="lightbox-role" id="lbRole" hidden></div>
+        </div>
+        <div class="lightbox-footer">
+          <a class="btn-pill sage" id="lbLink" href="#" target="_blank" rel="noopener noreferrer">
+            <span id="lbLinkText" data-i18n="modal.open">Buka Proyek</span>
+            <span class="btn-pill-arrow" aria-hidden="true">→</span>
+          </a>
+          <div class="lightbox-nav">
+            <button class="lb-nav-btn" id="lbPrev" type="button" aria-label="Karya sebelumnya">←</button>
+            <span class="lb-counter mono" id="lbCounter">01 / 04</span>
+            <button class="lb-nav-btn" id="lbNext" type="button" aria-label="Karya berikutnya">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const $ = (sel, root = document) => root.querySelector(sel);
+      const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+
+      // Toast feedback
+      const toastEl = $('#toast');
+      let toastTimer;
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+      }
+
+      // Scroll Choreography: Progress Bar, Sticky Depth, Parallax & Botanical Drift
+      const topbarEl = $('.topbar');
+      const scrollProgress = $('#scrollProgress');
+      const heroArtworkImg = $('.hero-artwork img');
+      const aboutPortraitImg = $('.about-portrait-card img');
+      const aboutPortraitCard = $('.about-portrait-card');
+      const driftEls = $$('[data-scroll-drift]');
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let rafPending = false;
+
+      function updateScrollEffects() {
+        rafPending = false;
+        const y = window.scrollY || 0;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+
+        if (scrollProgress) {
+          scrollProgress.style.transform = `scaleX(${ratio.toFixed(4)})`;
+        }
+        if (topbarEl) {
+          topbarEl.classList.toggle('scrolled', y > 32);
+        }
+
+        if (prefersReducedMotion) return;
+
+        // Subtle Hero artwork depth parallax (bounded to prevent edge gaps)
+        if (heroArtworkImg) {
+          const offset = Math.min(48, Math.max(-18, y * 0.14));
+          heroArtworkImg.style.setProperty('--hero-parallax', `${offset.toFixed(1)}px`);
+        }
+
+        // Subtle About portrait vertical drift as it travels across viewport
+        if (aboutPortraitCard && aboutPortraitImg) {
+          const rect = aboutPortraitCard.getBoundingClientRect();
+          const vh = window.innerHeight || 800;
+          if (rect.bottom > 0 && rect.top < vh) {
+            const centerProgress = ((rect.top + rect.height / 2) - vh / 2) / vh;
+            const shift = Math.max(-16, Math.min(16, centerProgress * -24));
+            aboutPortraitImg.style.setProperty('--portrait-parallax', `${shift.toFixed(1)}px`);
+          }
+        }
+
+        // Botanical Nordic mandala drift + gentle rotation on scroll
+        driftEls.forEach((el) => {
+          const speed = parseFloat(el.dataset.scrollDrift || '0.05');
+          const shiftY = y * speed;
+          const rot = y * (speed * 0.25);
+          el.style.transform = `translate3d(0, ${shiftY.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg)`;
+        });
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!rafPending) {
+          rafPending = true;
+          requestAnimationFrame(updateScrollEffects);
+        }
+      }, { passive: true });
+      updateScrollEffects();
+
+      // Assign stagger indices inside [data-stagger] groups
+      $$('[data-stagger]').forEach((group) => {
+        $$('[data-stagger-item]', group).forEach((item, idx) => {
+          item.style.setProperty('--stagger-i', String(idx));
+        });
+      });
+
+      // Scroll Reveal Observer (supports directional data-reveal + stagger cascade)
+      const revealEls = $$('[data-reveal], [data-stagger]');
+      if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+        const obs = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('revealed');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: '0px 0px -2% 0px', threshold: 0.01 }
+        );
+        const vh = window.innerHeight || 800;
+        revealEls.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.98 && rect.bottom > 0) {
+            requestAnimationFrame(() => el.classList.add('revealed'));
+          } else {
+            obs.observe(el);
+          }
+        });
+      } else {
+        revealEls.forEach((el) => el.classList.add('revealed'));
+      }
+
+      // Mobile drawer
+      const menuToggle = $('#menuToggle');
+      const mobileDrawer = $('#mobileDrawer');
+      menuToggle?.addEventListener('click', () => {
+        const open = mobileDrawer.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      $$('#mobileDrawer a').forEach((a) => {
+        a.addEventListener('click', () => {
+          mobileDrawer.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Smooth jump buttons inside Hero rail
+      $$('.hero-rail-btn[data-jump]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.jump;
+          if (target) document.querySelector(target)?.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Interactive 3-Card Flashcards Flip
+      $$('.flashcard [data-flip]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          btn.closest('.flashcard')?.classList.toggle('flipped');
+        });
+      });
+
+      // Timeline Accordion Flashcard Rows
+      const timelineRows = $$('.timeline-row');
+      timelineRows.forEach((row) => {
+        const trigger = $('.timeline-trigger', row);
+        trigger?.addEventListener('click', () => {
+          const wasOpen = row.classList.contains('open');
+          timelineRows.forEach((r) => {
+            r.classList.remove('open');
+            $('.timeline-trigger', r)?.setAttribute('aria-expanded', 'false');
+          });
+          if (!wasOpen) {
+            row.classList.add('open');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // Project Filter, Symmetry & Re-Stagger Pop Animation
+      const filterTabs = $$('.filter-tab');
+      const projectsGrid = $('#projectsGrid');
+      const projectCards = $$('.project-card');
+      const projectCount = $('#projectCount');
+      let visibleCards = [];
+
+      function applyFilter(filter, animateCards) {
+        visibleCards = [];
+        projectCards.forEach((card) => {
+          const cats = (card.dataset.category || '').split(/\s+/).filter(Boolean);
+          const show = cats.includes(filter);
+          card.classList.remove('filter-pop');
+          card.style.display = show ? 'flex' : 'none';
+          if (show) {
+            card.style.setProperty('--stagger-i', String(visibleCards.length));
+            visibleCards.push(card);
+            if (animateCards && !prefersReducedMotion) {
+              void card.offsetWidth;
+              card.classList.add('filter-pop');
+            }
+          }
+        });
+        const count = visibleCards.length;
+        if (projectsGrid) {
+          projectsGrid.classList.toggle('cols-3', count === 3);
+        }
+        if (projectCount) {
+          projectCount.textContent = String(count).padStart(2, '0') + ' CARDS';
+        }
+      }
+
+      filterTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          filterTabs.forEach((t) => t.classList.remove('active'));
+          tab.classList.add('active');
+          applyFilter(tab.dataset.filter || 'featured', true);
+        });
+      });
+      applyFilter('featured', false);
+
+      // Lightbox Modal with Artwork/Proof Switch + Prev/Next
+      const lightbox = $('#lightbox');
+      const lbClose = $('#lbClose');
+      const lbImg = $('#lbImg');
+      const lbCat = $('#lbCat');
+      const lbTitle = $('#lbTitle');
+      const lbDesc = $('#lbDesc');
+      const lbRole = $('#lbRole');
+      const lbLink = $('#lbLink');
+      const lbLinkText = $('#lbLinkText');
+      const lbCounter = $('#lbCounter');
+      const lbProofSwitch = $('#lbProofSwitch');
+      const proofToggleBtns = $$('.proof-toggle-btn', lbProofSwitch);
+      let activeIdx = 0;
+      let currentCard = null;
+
+      function updateLightboxMedia(mode) {
+        if (!currentCard) return;
+        const artSrc = currentCard.dataset.img || '';
+        const proofSrc = currentCard.dataset.proofImg || '';
+        lbImg.src = (mode === 'proof' && proofSrc) ? proofSrc : artSrc;
+        proofToggleBtns.forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
+      }
+
+      proofToggleBtns.forEach((btn) => {
+        btn.addEventListener('click', () => updateLightboxMedia(btn.dataset.mode || 'art'));
+      });
+
+      function openLightbox(card) {
+        currentCard = card;
+        const list = visibleCards.includes(card) ? visibleCards : projectCards;
+        activeIdx = Math.max(0, list.indexOf(card));
+        const isEn = document.documentElement.lang === 'en';
+
+        if (card.dataset.proofImg) {
+          lbProofSwitch.classList.add('show');
+          updateLightboxMedia('art');
+        } else {
+          lbProofSwitch.classList.remove('show');
+          lbImg.src = card.dataset.img || '';
+        }
+        lbImg.alt = card.dataset.title || 'Preview';
+        lbCat.textContent = (isEn && card.dataset.catLabelEn) ? card.dataset.catLabelEn : (card.dataset.catLabel || 'Project');
+        lbTitle.textContent = card.dataset.title || 'Project';
+        lbDesc.textContent = (isEn && card.dataset.descEn) ? card.dataset.descEn : (card.dataset.desc || '');
+
+        const roleText = (isEn && card.dataset.roleEn) ? card.dataset.roleEn : (card.dataset.role || '');
+        if (roleText) {
+          lbRole.textContent = roleText;
+          lbRole.hidden = false;
+        } else {
+          lbRole.hidden = true;
+        }
+
+        const href = card.dataset.link || '#';
+        lbLink.href = href;
+        const isAiStudio = href.includes('ai.studio/apps');
+        lbLinkText.textContent = isAiStudio
+          ? (isEn ? 'Open Prototype (AI Studio)' : 'Buka Prototipe Interaktif')
+          : (isEn ? 'Open Project' : 'Buka Proyek');
+
+        lbCounter.textContent = String(activeIdx + 1).padStart(2, '0') + ' / ' + String(list.length).padStart(2, '0');
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+        lbClose.focus();
+      }
+
+      function stepLightbox(delta) {
+        const list = visibleCards.length ? visibleCards : projectCards;
+        if (!list.length) return;
+        openLightbox(list[(activeIdx + delta + list.length) % list.length]);
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden', 'true');
+      }
+
+      projectCards.forEach((c) => c.addEventListener('click', () => openLightbox(c)));
+      $('#lbPrev')?.addEventListener('click', () => stepLightbox(-1));
+      $('#lbNext')?.addEventListener('click', () => stepLightbox(1));
+      lbClose?.addEventListener('click', closeLightbox);
+      lightbox?.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') stepLightbox(-1);
+        if (e.key === 'ArrowRight') stepLightbox(1);
+      });
+
+      // Copy & Share & Print actions
+      $$('.copy-chip[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const val = btn.dataset.copy || '';
+          const isEn = document.documentElement.lang === 'en';
+          try {
+            if (navigator.clipboard && val) await navigator.clipboard.writeText(val);
+            showToast((isEn ? 'Copied: ' : 'Tersalin: ') + val);
+          } catch (err) {}
+        });
+      });
+
+      $('#shareBtn')?.addEventListener('click', async () => {
+        const isEn = document.documentElement.lang === 'en';
+        try {
+          if (navigator.clipboard) await navigator.clipboard.writeText(window.location.href);
+          showToast(isEn ? 'Portfolio link copied to clipboard' : 'Tautan portofolio disalin');
+        } catch (err) {}
+      });
+
+      $('#printCvBtn')?.addEventListener('click', () => window.print());
+      $('#printCvBtnFooter')?.addEventListener('click', () => window.print());
+
+      // Active Nav Highlight
+      const navLinks = $$('.nav-links a');
+      const sections = $$('main section[id]');
+      const navObs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              navLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+            }
+          });
+        },
+        { rootMargin: '-35% 0px -55% 0px' }
+      );
+      sections.forEach((s) => navObs.observe(s));
+
+      // Bilingual ID / EN Controller
+      const translations = {
+        en: {
+          'nav.about': 'Profile',
+          'nav.works': 'Works',
+          'nav.skills': 'Skills',
+          'nav.timeline': 'Timeline',
+          'nav.contact': 'Contact',
+          'nav.cta': 'Get in touch',
+          'hero.kicker': "Hello, I'm Nur Abdullah Kholiq",
+          'hero.title': 'Pharmacy &amp;<br />Creative Builder',
+          'hero.noteTitle': 'Clinical rigor meets visual storytelling.',
+          'hero.noteText': 'Clinical Pharmacy undergraduate (STIKes WDH), Pharmacy Content Creator, Property Live Host, and Health Web App Builder.',
+          'hero.m1.title': 'Medicine &amp; Clinical Compounding',
+          'hero.m1.sub': 'ATTK · Prescriptions · Patient PIO',
+          'hero.m2.title': 'Vibe Coding &amp; AI Web Apps',
+          'hero.m2.sub': 'Ruang Obat · TENSI CARE · Kalarma',
+          'hero.m3.title': 'Visual Creator &amp; Live Host',
+          'hero.m3.sub': 'Canva · CapCut · Winfield BSD',
+          'rail.1.title': 'Clinical Pharmacy',
+          'rail.1.sub': 'ATTK &amp; Medication Counseling',
+          'rail.2.title': 'Web Apps &amp; Game',
+          'rail.2.sub': 'Ruang Obat, TENSI CARE &amp; Kalarma',
+          'rail.3.title': 'Visual &amp; Video Craft',
+          'rail.3.sub': 'Canva, CapCut &amp; Sastra Medis',
+          'rail.4.title': 'Live Host &amp; Commerce',
+          'rail.4.sub': 'Winfield Property &amp; Marketplaces',
+          'trust.label': 'Experience &amp; Affiliations',
+          'about.kicker': 'About me',
+          'about.headline': 'Pharmacist.<span>Visual Creator.</span>Web Builder.',
+          'about.sub': 'Bridging pharmaceutical precision with warm, accessible digital storytelling and interactive products.',
+          'about.body': 'Final-year Clinical and Community Pharmacy undergraduate at STIKes Widya Dharma Husada (Class President) and SMK Letris 2 Pharmacy alumnus with hands-on pharmacy assistant and digital creator experience at Apotek LakuFarma—now building health-education web apps like Ruang Obat and TENSI CARE.',
+          'about.ctaWorks': 'Explore Works',
+          'about.ctaCv': 'Print / Save CV (PDF)',
+          'about.captionRole': 'B.Pharm Student · STIKes WDH (2023—2027)',
+          'ab.p1.t': 'Medicine &amp; Compounding',
+          'ab.p1.d': 'ATTK at LakuFarma (6 mo) &amp; Apotek Granada Intern.',
+          'ab.p2.t': 'Vibe Coding Web Apps',
+          'ab.p2.d': 'Ruang Obat, TENSI CARE &amp; Kalarma Village RPG.',
+          'ab.p3.t': 'Content &amp; E-Commerce',
+          'ab.p3.d': 'Canva/CapCut, 99+ IG Posts &amp; 3 Marketplaces.',
+          'ab.p4.t': 'Live Host &amp; Literature',
+          'ab.p4.d': 'Winfield BSD, Class Lead &amp; 31 Works @breatodox_.',
+          'fc.kicker': 'Behind the Works · Interactive Flashcards',
+          'fc.title': 'Three Core Pillars in Compact Flashcards',
+          'fc.lead': 'Flip any flashcard below to reveal key hands-on experience, tools, and outcomes.',
+          'fc.flipBtn': 'Flip Flashcard ↻',
+          'fc.backBtn': 'Flip Back ↺',
+          'fc.1.title': 'Pharmacy Practice &amp; PIO',
+          'fc.1.front': 'Prescription dispensing, compounding, and patient guidance.',
+          'fc.1.p1': 'ATTK at Apotek LakuFarma (6 months): prescription fulfillment, compounding, and inventory.',
+          'fc.1.p2': 'Pharmacy Assistant Intern at Apotek Granada under pharmacist supervision.',
+          'fc.1.p3': 'Medicine Information Services (PIO) supporting safe patient medication use.',
+          'fc.2.title': 'Creative Content &amp; Live Host',
+          'fc.2.front': 'Canva/CapCut visuals, pharmacy socials, and live broadcasting.',
+          'fc.2.p1': 'Content Creator at Apotek LakuFarma (9 months): 99+ IG posts &amp; educational TikToks.',
+          'fc.2.p2': 'Managed online storefronts across TikTok Shop, Shopee, and Tokopedia.',
+          'fc.2.p3': 'Property Live Streaming Host at PT Analis Properti Indonesia (Winfield BSD).',
+          'fc.3.title': 'Health Web Apps &amp; Game',
+          'fc.3.front': 'Designed and built Ruang Obat, TENSI CARE, and Kalarma Village.',
+          'fc.3.p1': 'Ruang Obat: 6-point official label checker, 3D packaging studio &amp; DAGUSIBU quizzes.',
+          'fc.3.p2': 'TENSI CARE: 6 hypertension modules, 6+ drug classes &amp; Kemenkes/PERHI/WHO guides.',
+          'fc.3.p3': 'Kalarma Village: cozy apothecary fantasy adventure game with XP &amp; audio controls.',
+          'skills.kicker': 'Core Capabilities',
+          'skills.title': 'Skills Built Across Clinic &amp; Studio',
+          'skills.lead': 'Three complementary skill pillars spanning dispensary care, media production, and web prototyping.',
+          'tier.1.title': 'Pharmaceutical Care',
+          'tier.1.desc': 'Prescription accuracy, medication safety guidance, and daily pharmacy administration.',
+          'tier.1.i1': 'Prescription dispensing &amp; compounding',
+          'tier.1.i2': 'Patient Medicine Information (PIO)',
+          'tier.1.i3': 'Inventory receiving &amp; stock control',
+          'tier.1.i4': 'Lab safety standards &amp; DAGUSIBU',
+          'tier.cta': 'View Timeline',
+          'tier.2.title': 'Visual Content &amp; Web Apps',
+          'tier.2.desc': 'Translating clinical topics into clear visual campaigns, videos, and interactive web apps.',
+          'tier.2.i1': 'Vibe coding Ruang Obat, TENSI CARE &amp; Kalarma Village',
+          'tier.2.i2': 'Canva graphics &amp; CapCut short-form video',
+          'tier.2.i3': 'Instagram &amp; TikTok brand management',
+          'tier.2.i4': 'TikTok Shop, Shopee &amp; Tokopedia ops',
+          'tier.2.cta': 'Open Works',
+          'tier.3.title': 'Live Hosting &amp; Leadership',
+          'tier.3.desc': 'Confident on-camera presentation and organized academic team coordination.',
+          'tier.3.i1': 'Property Live Streaming Host (Winfield BSD)',
+          'tier.3.i2': 'Interactive presentation scripting',
+          'tier.3.i3': 'Class President · STIKes WDH B.Pharm',
+          'tier.3.i4': 'Fast-paced F&amp;B hospitality &amp; service',
+          'tier.3.cta': 'Collaborate',
+          'proj.kicker': 'Project Gallery',
+          'proj.title': 'Featured Works &amp; Proofs',
+          'proj.lead': 'Click any card to view details, toggle between illustrated cover and live app proof, or launch links.',
+          'filter.featured': 'Featured Works (4)',
+          'filter.web': 'Web Apps (3)',
+          'filter.proofs': 'Live Proofs &amp; Archive',
+          'proj.1.desc': '6-point medication label checker, 3D packaging studio, digital cabinet, and DAGUSIBU quizzes.',
+          'proj.2.desc': '6 hypertension modules, guides to 6+ antihypertensive drug classes, and blood pressure tracker.',
+          'proj.3.desc': 'Cozy apothecary fantasy adventure web game with character selection and XP progression.',
+          'proj.4.desc': 'Apotek LakuFarma visual campaigns (IG &amp; TikTok) and @breatodox_ storytelling.',
+          'proof.1.desc': 'Original live UI screenshot of the Ruang Obat label &amp; cabinet studio.',
+          'proof.2.desc': 'Hypertension education navigation and antihypertensive medication guide.',
+          'proof.3.desc': 'Cozy fantasy apothecary village adventure world and XP system.',
+          'proof.4.desc': '99+ pharmacy education posts and official campaign visuals.',
+          'proof.5.desc': '5.2K+ likes across short-form pharmacy education videos.',
+          'proof.6.desc': '31 medical-literature &amp; editorial visual works.',
+          'proof.7.desc': 'Nature photography journal and Shutterstock contributor portfolio.',
+          'proof.8.desc': 'Original design and photography collage preserved from repository.',
+          'card.view': 'View',
+          'tl.kicker': 'Education &amp; Experience',
+          'tl.title': 'Timeline &amp; Latest Milestones',
+          'tl.lead': 'Click any milestone row to expand role details and flashcard illustration.',
+          'tl.1.tag': 'Higher Education · Tangerang',
+          'tl.1.title': 'STIKes Widya Dharma Husada — B.Pharm &amp; Class President',
+          'tl.1.sub': 'Building pharmacy web apps alongside academic leadership.',
+          'tl.1.b1': 'Serving as Class President in S1 Clinical &amp; Community Pharmacy (expected 2027).',
+          'tl.1.b2': 'Built web-based patient education prototypes Ruang Obat and TENSI CARE.',
+          'tl.2.tag': 'Property Broadcasting · Winfield',
+          'tl.2.title': 'Live Streaming Host — PT Analis Properti Indonesia',
+          'tl.2.sub': 'Interactive live property marketing for BSD City &amp; Park Serpong.',
+          'tl.2.b1': 'Scripted and hosted live broadcasts presenting strategic Tangerang properties.',
+          'tl.2.b2': 'Engaged prospective buyers in real-time Q&amp;A to drive inquiries.',
+          'tl.3.tag': 'Digital &amp; E-Commerce · 9 Months',
+          'tl.3.title': 'Content Creator &amp; Social Media Manager — Apotek LakuFarma',
+          'tl.3.sub': 'Canva/CapCut production and 3-marketplace storefront management.',
+          'tl.3.b1': 'Managed Instagram @lakufarma (99+ posts) and TikTok @lakufarmaa with tens of thousands of views.',
+          'tl.3.b2': 'Operated pharmacy storefronts on TikTok Shop, Shopee, and Tokopedia.',
+          'tl.4.tag': 'Pharmacy Operations · 6 Months',
+          'tl.4.title': 'Pharmacy Technical Assistant (ATTK) — Apotek LakuFarma',
+          'tl.4.sub': 'Prescription dispensing, compounding, PIO counseling &amp; inventory.',
+          'tl.4.b1': 'Prepared prescriptions accurately and delivered Medicine Information Services (PIO).',
+          'tl.4.b2': 'Handled inventory receiving, stock tracking, and daily sales administration.',
+          'tl.5.tag': 'Foundation &amp; Hospitality',
+          'tl.5.title': 'SMK Letris 2 Pharmacy · Apotek Granada Intern · Orbit Brasserie',
+          'tl.5.sub': 'Vocational pharmacy training and agile hospitality service.',
+          'tl.5.b1': 'Graduated SMK Letris 2 Pharmacy (2020—2023) with Apotek Granada internship (2022).',
+          'tl.5.b2': 'F&amp;B Server at Orbit Brasserie (2023), sharpening fast-paced customer service.',
+          'contact.kicker': 'Connect &amp; Collaborate',
+          'contact.title': "Let's Connect &amp; Create",
+          'contact.lead': 'Available for clinical pharmacy roles, digital health education, live hosting, and web prototyping.',
+          'contact.directKicker': 'Direct Channels',
+          'contact.copy': 'Copy',
+          'contact.availTitle': 'South Tangerang, Indonesia',
+          'contact.availSub': 'Open for Pharmacy, Live Host &amp; Web App Roles',
+          'contact.waCta': 'WhatsApp Chat',
+          'cred.kicker': 'Credentials Summary',
+          'cred.1.tag': 'University',
+          'cred.1.sub': 'S1 Clinical Pharmacy (2023—2027) · Class President',
+          'cred.2.tag': 'Apotek LakuFarma',
+          'cred.3.tag': 'Creative Studio',
+          'cred.4.tag': 'Core Tools',
+          'cred.4.sub': 'Health Education &amp; AI Prototyping',
+          'contact.share': 'Share Portfolio',
+          'modal.artMode': 'Theme Artwork',
+          'modal.proofMode': 'Live Screenshot',
+          'modal.open': 'Open Project'
+        }
+      };
+
+      const origHTML = new Map();
+      $$('[data-i18n]').forEach((el) => origHTML.set(el, el.innerHTML));
+      const langBtns = $$('.lang-toggle button');
+
+      function setLanguage(lang) {
+        const isEn = lang === 'en';
+        $$('[data-i18n]').forEach((el) => {
+          const key = el.dataset.i18n;
+          if (isEn && translations.en[key]) {
+            el.innerHTML = translations.en[key];
+          } else if (origHTML.has(el)) {
+            el.innerHTML = origHTML.get(el);
+          }
+        });
+        document.documentElement.lang = isEn ? 'en' : 'id';
+        langBtns.forEach((btn) => {
+          const active = btn.dataset.lang === lang;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        try { localStorage.setItem('portfolio-language', lang); } catch (err) {}
+      }
+
+      langBtns.forEach((btn) => btn.addEventListener('click', () => setLanguage(btn.dataset.lang || 'id')));
+      let saved = 'id';
+      try { saved = localStorage.getItem('portfolio-language') || 'id'; } catch (err) {}
+      setLanguage(saved === 'en' ? 'en' : 'id');
+    })();
+  </script>
+</body>
+</html>
